@@ -108,7 +108,7 @@ const fill = el => el.style.setProperty('--p', (el.value - el.min) / (el.max - e
 function fromFile(file){
   const base = decodeURIComponent(file).replace(/\.[^.]+$/, '').replace(/_/g, ' ');
   const m = base.match(/^(.+?)\s+-\s+(.+)$/);
-  return m ? {artist:m[1].trim(), title:m[2].trim()} : {artist:'', title:base.trim()};
+  return m ? {artist:m[2].trim(), title:m[1].trim()} : {artist:'', title:base.trim()};
 }
 
 async function loadTracks(){
