@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Music Player</title>
-<link rel="icon" type="image/x-icon" href="geycat.ico">
 <style>
 :root{
   --bg:#14110f; --panel:#1d1916; --row:#26211d; --line:#332c27;
@@ -50,9 +49,19 @@ input[type=range]{-webkit-appearance:none;appearance:none;height:4px;border-radi
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--text)}
 input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--text)}
 .vol input{flex:0 1 100px}
+[hidden]{display:none!important}
+#lyrics{flex:1;overflow-y:auto;padding:0 24px;position:relative}
+.sync{padding:32vh 0}
+.ln{display:block;width:100%;text-align:left;font-size:clamp(1.3rem,4vw,1.9rem);font-weight:700;line-height:1.25;padding:8px 0;color:var(--muted);opacity:.5;transition:color .25s,opacity .25s}
+.ln:hover{opacity:.85}
+.ln.active{color:var(--text);opacity:1}
+.ln.gap{font-size:1.1rem}
+.plain{white-space:pre-wrap;font-size:1.1rem;line-height:1.7;max-width:60ch;padding-bottom:24px}
+.note{color:var(--muted);font-size:13px;padding:8px 0 16px}
+@media (prefers-reduced-motion:reduce){.ln{transition:none}}
 @media (max-width:640px){
   footer{grid-template-columns:1fr;gap:10px}
-  .seek{width:100%}.vol{display:none}.ctrl{width:100%}
+  .seek{width:100%}.vol{justify-content:center}.vol input,.vol .vi{display:none}.ctrl{width:100%}
   .now{text-align:center}
 }
 </style>
@@ -71,6 +80,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radiu
 </header>
 
 <main id="list" aria-label="Songs"></main>
+<section id="lyrics" aria-label="Lyrics" aria-live="polite" hidden></section>
 
 <footer>
   <div class="now"><div class="t" id="npTitle">Nothing playing</div><div class="a" id="npArtist"></div></div>
@@ -82,7 +92,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radiu
     </div>
     <div class="seek"><span id="cur">0:00</span><input type="range" id="seekbar" min="0" max="1000" value="0" aria-label="Seek"><span id="dur">0:00</span></div>
   </div>
-  <div class="vol"><svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.500 3A4.500 4.500 0 0014 8v8a4.500 4.500 0 002.500-4z"/></svg><input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume"></div>
+  <div class="vol"><button class="toggle" id="lyricsBtn" aria-pressed="false" aria-label="Lyrics" title="Lyrics (L)"><svg viewBox="0 0 24 24"><path d="M3 5h18v2H3zm0 6h12v2H3zm0 6h18v2H3z"/></svg></button><svg class="vi" viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.500 3A4.500 4.500 0 0014 8v8a4.500 4.500 0 002.500-4z"/></svg><input type="range" id="volume" min="0" max="100" value="80" aria-label="Volume"></div>
 </footer>
 
 <audio id="audio" preload="metadata"></audio>
@@ -108,7 +118,7 @@ const fill = el => el.style.setProperty('--p', (el.value - el.min) / (el.max - e
 function fromFile(file){
   const base = decodeURIComponent(file).replace(/\.[^.]+$/, '').replace(/_/g, ' ');
   const m = base.match(/^(.+?)\s+-\s+(.+)$/);
-  return m ? {artist:m[2].trim(), title:m[1].trim()} : {artist:'', title:base.trim()};
+  return m ? {artist:m[1].trim(), title:m[2].trim()} : {artist:'', title:base.trim()};
 }
 
 async function loadTracks(){
@@ -167,6 +177,7 @@ function playTrack(i){
   $('npTitle').textContent = t.title;
   $('npArtist').textContent = t.artist;
   document.title = t.title + ' · ' + PLAYLIST_TITLE;
+  lyricsTrackChanged();
   if ('mediaSession' in navigator){
     navigator.mediaSession.metadata = new MediaMetadata({title:t.title, artist:t.artist});
   }
@@ -255,6 +266,7 @@ audio.volume = 0.8; fill($('volume'));
 document.addEventListener('keydown', e => {
   if (e.target.matches('input,button') || e.target.closest('.track') || e.ctrlKey || e.metaKey) return;
   if (e.code === 'Space'){ e.preventDefault(); toggle(); }
+  else if (e.key === 'l' || e.key === 'L') setLyrics(!lyricsOpen);
 });
 
 if ('mediaSession' in navigator){
@@ -263,6 +275,113 @@ if ('mediaSession' in navigator){
   navigator.mediaSession.setActionHandler('nexttrack', () => next(false));
   navigator.mediaSession.setActionHandler('previoustrack', prev);
 }
+
+/* ---- Lyrics (off by default) ---- */
+const lyricsEl = $('lyrics'), lyricsBtn = $('lyricsBtn');
+const lyrCache = new Map();
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let lyricsOpen = false, lyr = null, lyrEls = [], lyrIdx = -1, lyrToken = 0, lyrHoldUntil = 0;
+
+const songUrl = p => SONGS_DIR + p.split('/').map(encodeURIComponent).join('/');
+
+function parseLrc(text){
+  const lines = []; let offset = 0;
+  for (const raw of text.split(/\r?\n/)){
+    const off = raw.match(/^\[offset:\s*([+-]?\d+)\s*\]/i);
+    if (off){ offset = +off[1] / 1000; continue; }
+    const re = /\[(\d+):(\d+(?:\.\d+)?)\]/g, times = [];
+    let m, last = 0;
+    while ((m = re.exec(raw)) !== null){ times.push(+m[1] * 60 + parseFloat(m[2])); last = re.lastIndex; }
+    if (!times.length) continue; // skips [ar:...] style metadata too
+    const t = raw.slice(last).replace(/<\d+:\d+(?:\.\d+)?>/g, '').trim();
+    times.forEach(time => lines.push({time: time - offset, text: t}));
+  }
+  return lines.sort((a, b) => a.time - b.time);
+}
+
+async function loadLyrics(i){
+  if (lyrCache.has(i)) return lyrCache.get(i);
+  const t = tracks[i];
+  const get = async p => { const r = await fetch(songUrl(p)); if (!r.ok) throw 0; return r.text(); };
+  let res = {type: 'none'};
+  if (t.syncedLyrics){
+    try {
+      const lines = parseLrc(await get(t.syncedLyrics));
+      if (lines.some(l => l.text)) res = {type: 'synced', lines};
+    } catch {}
+  }
+  if (res.type === 'none' && t.lyrics){
+    try {
+      const text = (await get(t.lyrics)).trim();
+      if (text) res = {type: 'plain', text};
+    } catch {}
+  }
+  lyrCache.set(i, res);
+  return res;
+}
+
+const lyricsMsg = s => { lyr = null; lyrEls = []; lyricsEl.innerHTML = `<p class="msg">${s}</p>`; };
+
+async function showLyrics(){
+  lyricsEl.scrollTop = 0; lyrIdx = -1;
+  const cur = pos >= 0 ? order[pos] : -1;
+  if (cur < 0){ lyricsMsg('Play a song to see its lyrics.'); return; }
+  const token = ++lyrToken;
+  lyricsMsg('Loading lyrics…');
+  const res = await loadLyrics(cur);
+  if (token !== lyrToken) return; // track changed while loading
+  lyr = res;
+  if (res.type === 'synced'){
+    lyricsEl.innerHTML = '<div class="sync">' + res.lines.map((l, k) =>
+      `<button class="ln${l.text ? '' : ' gap'}" data-k="${k}"${l.text ? '' : ' aria-hidden="true" tabindex="-1"'}>${l.text ? esc(l.text) : '♪'}</button>`).join('') + '</div>';
+    lyrEls = [...lyricsEl.querySelectorAll('.ln')];
+    updateLyrics(true);
+  } else if (res.type === 'plain'){
+    lyrEls = [];
+    lyricsEl.innerHTML = '<p class="note">Lyrics aren’t time-synced for this song.</p><div class="plain"></div>';
+    lyricsEl.querySelector('.plain').textContent = res.text;
+  } else {
+    lyricsMsg('No lyrics available for this song.');
+  }
+}
+
+function updateLyrics(force){
+  if (!lyricsOpen || !lyr || lyr.type !== 'synced') return;
+  const L = lyr.lines, t = audio.currentTime + 0.2;
+  let lo = 0, hi = L.length - 1, k = -1;
+  while (lo <= hi){ const mid = (lo + hi) >> 1; if (L[mid].time <= t){ k = mid; lo = mid + 1; } else hi = mid - 1; }
+  if (k === lyrIdx && !force) return;
+  if (lyrEls[lyrIdx]) lyrEls[lyrIdx].classList.remove('active');
+  lyrIdx = k;
+  const el = lyrEls[k];
+  if (!el) return;
+  el.classList.add('active');
+  if (force || Date.now() > lyrHoldUntil){
+    const top = el.offsetTop - lyricsEl.clientHeight / 2 + el.offsetHeight / 2;
+    lyricsEl.scrollTo({top, behavior: force || reduceMotion.matches ? 'auto' : 'smooth'});
+  }
+}
+
+function setLyrics(on){
+  lyricsOpen = on;
+  lyricsBtn.setAttribute('aria-pressed', on);
+  lyricsEl.hidden = !on;
+  $('list').hidden = on;
+  if (on) showLyrics();
+  else document.querySelector('.track.current')?.scrollIntoView({block: 'nearest'});
+}
+function lyricsTrackChanged(){ if (lyricsOpen) showLyrics(); }
+
+lyricsBtn.onclick = () => setLyrics(!lyricsOpen);
+lyricsEl.addEventListener('click', e => {
+  const b = e.target.closest('.ln'); if (!b || !lyr || lyr.type !== 'synced') return;
+  audio.currentTime = Math.max(0, lyr.lines[+b.dataset.k].time);
+  lyrHoldUntil = 0; updateLyrics(true);
+});
+// pause auto-scroll for a few seconds when the visitor scrolls manually
+['wheel', 'touchmove'].forEach(ev => lyricsEl.addEventListener(ev, () => { lyrHoldUntil = Date.now() + 4000; }, {passive: true}));
+audio.addEventListener('timeupdate', () => updateLyrics());
+audio.addEventListener('seeked', () => updateLyrics(true));
 
 /* ---- Start ---- */
 loadTracks().then(list => {
