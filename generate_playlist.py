@@ -1,15 +1,11 @@
-#!/usr/bin/env python3
-"""Scans the songs folder and writes songs/playlist.json.
-
-Usage: python generate_playlist.py [songs-folder]   (default: ./songs)
-"""
+from mutagen.mp3 import MP3
+import time
 import json
 import re
 import sys
 from pathlib import Path
 
 AUDIO_EXTS = {".mp3", ".m4a", ".aac", ".ogg", ".oga", ".opus", ".wav", ".flac", ".weba"}
-
 
 def natural_key(name):
     # Sorts "Track 2" before "Track 10", ignoring case
@@ -26,8 +22,14 @@ def main():
         key=natural_key,
     )
 
+    filedata = []
+    for f in files:
+        audio = MP3(folder / f)
+        duration = audio.info.length
+        filedata.append({"file": f, "duration": duration})
+
     out = folder / "playlist.json"
-    out.write_text(json.dumps([{"file": f} for f in files], indent=2, ensure_ascii=False), encoding="utf-8")
+    out.write_text(json.dumps(filedata, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"Wrote {len(files)} songs to {out}")
 
 
