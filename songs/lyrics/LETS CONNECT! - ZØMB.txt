@@ -1,0 +1,8 @@
+The bluetooth device is connected uh, succesfully
+The bluetooth device is ready to pair
+The bluetooth device is connected uh, succesfully
+(fully, fully, fully, fully, fully)
+The bluetooth device is ready to pair
+(pair, pair, pair, pair, pair)
+The bluetooth device is connected uh, succesfully
+(fully, fully, fully, fully, fully)

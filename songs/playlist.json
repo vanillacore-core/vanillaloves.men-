@@ -1,830 +1,1583 @@
 [
   {
     "file": "404 - milkypossum.mp3",
-    "duration": 146.70367346938775
+    "title": "404",
+    "artist": "milkypossum",
+    "duration": 146.7,
+    "lyrics": "lyrics/404 - milkypossum.txt",
+    "syncedLyrics": "lyrics/404 - milkypossum.lrc"
   },
   {
     "file": "743⁺Aether_✧ ˳ ⁎ ¹¹¹} ⁺ . ˳ - Jaron Steele.mp3",
-    "duration": 272.64
+    "title": "743⁺Aether*✧ ˳ ⁎ ¹¹¹} ⁺ . ˳",
+    "artist": "Jaron Steele",
+    "duration": 272.6,
+    "lyrics": "lyrics/743⁺Aether_✧ ˳ ⁎ ¹¹¹} ⁺ . ˳ - Jaron Steele.txt",
+    "syncedLyrics": "lyrics/743⁺Aether_✧ ˳ ⁎ ¹¹¹} ⁺ . ˳ - Jaron Steele.lrc"
   },
   {
     "file": "1234IFYOUWANTILLGIVEYOUMORE - iMpuriest.mp3",
-    "duration": 227.1869387755102
+    "title": "1234IFYOUWANTILLGIVEYOUMORE",
+    "artist": "iMpuriest",
+    "duration": 227.2
   },
   {
     "file": "2000 KARMA - MisoKsoup.mp3",
-    "duration": 220.91755102040815
+    "title": "2000 KARMA",
+    "artist": "MisoKsoup",
+    "duration": 220.9,
+    "lyrics": "lyrics/2000 KARMA - MisoKsoup.txt",
+    "syncedLyrics": "lyrics/2000 KARMA - MisoKsoup.lrc"
   },
   {
     "file": "_Sobs Quietly_ - Mom Jeans..mp3",
-    "duration": 118.54367346938776
+    "title": "*Sobs Quietly*",
+    "artist": "Mom Jeans.",
+    "duration": 118.5,
+    "lyrics": "lyrics/_Sobs Quietly_ - Mom Jeans..txt",
+    "syncedLyrics": "lyrics/_Sobs Quietly_ - Mom Jeans..lrc"
   },
   {
     "file": "ACT RIGHT - femtanyl.mp3",
-    "duration": 144.065306122449
+    "title": "ACT RIGHT",
+    "artist": "femtanyl",
+    "duration": 144.1,
+    "lyrics": "lyrics/ACT RIGHT - femtanyl.txt",
+    "syncedLyrics": "lyrics/ACT RIGHT - femtanyl.lrc"
   },
   {
     "file": "Acups - AKA Ezzy.mp3",
-    "duration": 135.70612244897958
+    "title": "Acups",
+    "artist": "AKA Ezzy",
+    "duration": 135.7,
+    "lyrics": "lyrics/Acups - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/Acups - AKA Ezzy.lrc"
   },
   {
     "file": "ALL THE TIME - femtanyl.mp3",
-    "duration": 157.6751020408163
+    "title": "ALL THE TIME",
+    "artist": "femtanyl",
+    "duration": 157.7,
+    "lyrics": "lyrics/ALL THE TIME - femtanyl.txt",
+    "syncedLyrics": "lyrics/ALL THE TIME - femtanyl.lrc"
   },
   {
     "file": "Almost Perfect - Sushi Soucy.mp3",
-    "duration": 132.5191836734694
+    "title": "Almost Perfect",
+    "artist": "Sushi Soucy",
+    "duration": 132.5,
+    "lyrics": "lyrics/Almost Perfect - Sushi Soucy.txt",
+    "syncedLyrics": "lyrics/Almost Perfect - Sushi Soucy.lrc"
   },
   {
     "file": "alone. - riuuk, she left me today.mp3",
-    "duration": 131.26530612244898
+    "title": "alone.",
+    "artist": "riuuk, she left me today",
+    "duration": 131.3
   },
   {
     "file": "amalgam breakcore - pengor.mp3",
-    "duration": 71.62775510204082
+    "title": "amalgam breakcore",
+    "artist": "pengor",
+    "duration": 71.6
   },
   {
     "file": "Amnesia Was Her Name - Lemon Demon.mp3",
-    "duration": 243.61795918367346
+    "title": "Amnesia Was Her Name",
+    "artist": "Lemon Demon",
+    "duration": 243.6,
+    "lyrics": "lyrics/Amnesia Was Her Name - Lemon Demon.txt",
+    "syncedLyrics": "lyrics/Amnesia Was Her Name - Lemon Demon.lrc"
   },
   {
     "file": "anarchy!!!! - STOMACH BOOK.mp3",
-    "duration": 224.18285714285713
+    "title": "anarchy!!!!",
+    "artist": "STOMACH BOOK",
+    "duration": 224.2,
+    "lyrics": "lyrics/anarchy!!!! - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/anarchy!!!! - STOMACH BOOK.lrc"
   },
   {
     "file": "AND I'M GONE - femtanyl.mp3",
-    "duration": 166.81795918367348
+    "title": "AND I'M GONE",
+    "artist": "femtanyl",
+    "duration": 166.8,
+    "lyrics": "lyrics/AND I'M GONE - femtanyl.txt",
+    "syncedLyrics": "lyrics/AND I'M GONE - femtanyl.lrc"
   },
   {
     "file": "Animals - STOMACH BOOK.mp3",
-    "duration": 194.79510204081632
+    "title": "Animals",
+    "artist": "STOMACH BOOK",
+    "duration": 194.8,
+    "lyrics": "lyrics/Animals - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/Animals - STOMACH BOOK.lrc"
   },
   {
     "file": "antidote - usedcvnt.mp3",
-    "duration": 191.89551020408163
+    "title": "antidote",
+    "artist": "usedcvnt",
+    "duration": 191.9
   },
   {
     "file": "Anybody Can Find Love (except you.) - hkmori.mp3",
-    "duration": 131.4742857142857
+    "title": "Anybody Can Find Love (except you.)",
+    "artist": "hkmori",
+    "duration": 131.5
   },
   {
     "file": "ARE WE STILL FRIENDS_ - Tyler, The Creator.mp3",
-    "duration": 265.6130612244898
+    "title": "ARE WE STILL FRIENDS?",
+    "artist": "Tyler, The Creator",
+    "duration": 265.6,
+    "lyrics": "lyrics/ARE WE STILL FRIENDS_ - Tyler, The Creator.txt",
+    "syncedLyrics": "lyrics/ARE WE STILL FRIENDS_ - Tyler, The Creator.lrc"
   },
   {
     "file": "ATTACKING VERTICAL - femtanyl.mp3",
-    "duration": 115.09551020408163
+    "title": "ATTACKING VERTICAL",
+    "artist": "femtanyl",
+    "duration": 115.1,
+    "lyrics": "lyrics/ATTACKING VERTICAL - femtanyl.txt",
+    "syncedLyrics": "lyrics/ATTACKING VERTICAL - femtanyl.lrc"
   },
   {
     "file": "AUTISM BE DAMNED! - Fur_Trash.mp3",
-    "duration": 165.4857142857143
+    "title": "AUTISM BE DAMNED!",
+    "artist": "Fur:Trash",
+    "duration": 165.5,
+    "lyrics": "lyrics/AUTISM BE DAMNED! - Fur_Trash.txt",
+    "syncedLyrics": "lyrics/AUTISM BE DAMNED! - Fur_Trash.lrc"
   },
   {
     "file": "Baby Hotline - Jack Stauber's Micropop.mp3",
-    "duration": 290.429387755102
+    "title": "Baby Hotline",
+    "artist": "Jack Stauber's Micropop",
+    "duration": 290.4,
+    "lyrics": "lyrics/Baby Hotline - Jack Stauber's Micropop.txt",
+    "syncedLyrics": "lyrics/Baby Hotline - Jack Stauber's Micropop.lrc"
   },
   {
     "file": "BAMBI - STOMACH BOOK, zombAe.mp3",
-    "duration": 185.65224489795918
+    "title": "BAMBI",
+    "artist": "STOMACH BOOK, zombAe",
+    "duration": 185.7,
+    "lyrics": "lyrics/BAMBI - STOMACH BOOK, zombAe.txt",
+    "syncedLyrics": "lyrics/BAMBI - STOMACH BOOK, zombAe.lrc"
   },
   {
     "file": "Beachboy - McCafferty.mp3",
-    "duration": 199.41877551020409
+    "title": "Beachboy",
+    "artist": "McCafferty",
+    "duration": 199.4,
+    "lyrics": "lyrics/Beachboy - McCafferty.txt",
+    "syncedLyrics": "lyrics/Beachboy - McCafferty.lrc"
   },
   {
     "file": "Beautiful Princess Disorder - milkypossum.mp3",
-    "duration": 120.08489795918368
+    "title": "Beautiful Princess Disorder",
+    "artist": "milkypossum",
+    "duration": 120.1,
+    "lyrics": "lyrics/Beautiful Princess Disorder - milkypossum.txt",
+    "syncedLyrics": "lyrics/Beautiful Princess Disorder - milkypossum.lrc"
   },
   {
     "file": "BEAUTIFUL PRINCESS WANTS ORDER - milkypossum.mp3",
-    "duration": 178.75591836734694
+    "title": "BEAUTIFUL PRINCESS WANTS ORDER",
+    "artist": "milkypossum",
+    "duration": 178.8,
+    "lyrics": "lyrics/BEAUTIFUL PRINCESS WANTS ORDER - milkypossum.txt",
+    "syncedLyrics": "lyrics/BEAUTIFUL PRINCESS WANTS ORDER - milkypossum.lrc"
   },
   {
     "file": "Beware - Deftones.mp3",
-    "duration": 360.80326530612246
+    "title": "Beware",
+    "artist": "Deftones",
+    "duration": 360.8,
+    "lyrics": "lyrics/Beware - Deftones.txt",
+    "syncedLyrics": "lyrics/Beware - Deftones.lrc"
   },
   {
     "file": "BJBs (Interlude) - AKA Ezzy.mp3",
-    "duration": 109.03510204081633
+    "title": "BJBs (Interlude)",
+    "artist": "AKA Ezzy",
+    "duration": 109.0
   },
   {
     "file": "bloodstream - Alyssa Grace.mp3",
-    "duration": 177.5804081632653
+    "title": "bloodstream",
+    "artist": "Alyssa Grace",
+    "duration": 177.6,
+    "lyrics": "lyrics/bloodstream - Alyssa Grace.txt",
+    "syncedLyrics": "lyrics/bloodstream - Alyssa Grace.lrc"
   },
   {
     "file": "BODY THE PISTOL - femtanyl.mp3",
-    "duration": 158.53714285714287
+    "title": "BODY THE PISTOL",
+    "artist": "femtanyl",
+    "duration": 158.5,
+    "lyrics": "lyrics/BODY THE PISTOL - femtanyl.txt",
+    "syncedLyrics": "lyrics/BODY THE PISTOL - femtanyl.lrc"
   },
   {
     "file": "Bottom - McCafferty.mp3",
-    "duration": 225.09714285714287
+    "title": "Bottom",
+    "artist": "McCafferty",
+    "duration": 225.1,
+    "lyrics": "lyrics/Bottom - McCafferty.txt",
+    "syncedLyrics": "lyrics/Bottom - McCafferty.lrc"
   },
   {
     "file": "Break This The Breaking Point 2 - Vertigoaway, Schizoscriptures.mp3",
-    "duration": 447.6604081632653
+    "title": "Break This The Breaking Point 2",
+    "artist": "Vertigoaway, Schizoscriptures",
+    "duration": 447.7,
+    "lyrics": "lyrics/Break This The Breaking Point 2 - Vertigoaway, Schizoscriptures.txt",
+    "syncedLyrics": "lyrics/Break This The Breaking Point 2 - Vertigoaway, Schizoscriptures.lrc"
   },
   {
     "file": "BUCK - Amelia Snow, AKA Ezzy.mp3",
-    "duration": 114.10285714285715
+    "title": "BUCK",
+    "artist": "Amelia Snow, AKA Ezzy",
+    "duration": 114.1
   },
   {
     "file": "Burn Me With A Bible - VIOLENT VIRA.mp3",
-    "duration": 245.4726530612245
+    "title": "Burn Me With A Bible",
+    "artist": "VIOLENT VIRA",
+    "duration": 245.5,
+    "lyrics": "lyrics/Burn Me With A Bible - VIOLENT VIRA.txt",
+    "syncedLyrics": "lyrics/Burn Me With A Bible - VIOLENT VIRA.lrc"
   },
   {
     "file": "But Not For Me - STOMACH BOOK.mp3",
-    "duration": 177.6326530612245
+    "title": "But Not For Me",
+    "artist": "STOMACH BOOK",
+    "duration": 177.6,
+    "lyrics": "lyrics/But Not For Me - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/But Not For Me - STOMACH BOOK.lrc"
   },
   {
     "file": "caffeinated business - jorj1357.mp3",
-    "duration": 188.29061224489797
+    "title": "caffeinated business",
+    "artist": "jorj1357",
+    "duration": 188.3,
+    "lyrics": "lyrics/caffeinated business - jorj1357.txt",
+    "syncedLyrics": "lyrics/caffeinated business - jorj1357.lrc"
   },
   {
     "file": "Call In the Coroner - Days N Daze.mp3",
-    "duration": 208.14367346938775
+    "title": "Call In the Coroner",
+    "artist": "Days N Daze",
+    "duration": 208.1,
+    "lyrics": "lyrics/Call In the Coroner - Days N Daze.txt",
+    "syncedLyrics": "lyrics/Call In the Coroner - Days N Daze.lrc"
   },
   {
     "file": "Cherry Waves - Deftones.mp3",
-    "duration": 317.83183673469387
+    "title": "Cherry Waves",
+    "artist": "Deftones",
+    "duration": 317.8,
+    "lyrics": "lyrics/Cherry Waves - Deftones.txt",
+    "syncedLyrics": "lyrics/Cherry Waves - Deftones.lrc"
   },
   {
     "file": "Christmas Kids - Roar.mp3",
-    "duration": 135.81061224489795
+    "title": "Christmas Kids",
+    "artist": "Roar",
+    "duration": 135.8,
+    "lyrics": "lyrics/Christmas Kids - Roar.txt",
+    "syncedLyrics": "lyrics/Christmas Kids - Roar.lrc"
   },
   {
     "file": "Cigarette Ahegao - Penelope Scott.mp3",
-    "duration": 184.08489795918368
+    "title": "Cigarette Ahegao",
+    "artist": "Penelope Scott",
+    "duration": 184.1,
+    "lyrics": "lyrics/Cigarette Ahegao - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Cigarette Ahegao - Penelope Scott.lrc"
   },
   {
     "file": "clementine's lament - astrid.mp3",
-    "duration": 266.8408163265306
+    "title": "clementine's lament",
+    "artist": "astrid",
+    "duration": 266.8,
+    "lyrics": "lyrics/clementine's lament - astrid.txt",
+    "syncedLyrics": "lyrics/clementine's lament - astrid.lrc"
   },
   {
     "file": "Clickbait - AKA Ezzy.mp3",
-    "duration": 145.05795918367346
+    "title": "Clickbait",
+    "artist": "AKA Ezzy",
+    "duration": 145.1,
+    "lyrics": "lyrics/Clickbait - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/Clickbait - AKA Ezzy.lrc"
   },
   {
     "file": "Constant Headache - Joyce Manor.mp3",
-    "duration": 184.37224489795918
+    "title": "Constant Headache",
+    "artist": "Joyce Manor",
+    "duration": 184.4,
+    "lyrics": "lyrics/Constant Headache - Joyce Manor.txt",
+    "syncedLyrics": "lyrics/Constant Headache - Joyce Manor.lrc"
   },
   {
     "file": "Corduroy - BoyWithUke.mp3",
-    "duration": 215.87591836734694
+    "title": "Corduroy",
+    "artist": "BoyWithUke",
+    "duration": 215.9,
+    "lyrics": "lyrics/Corduroy - BoyWithUke.txt",
+    "syncedLyrics": "lyrics/Corduroy - BoyWithUke.lrc"
   },
   {
     "file": "CornyLuvSongz - AKA Ezzy.mp3",
-    "duration": 139.83346938775512
+    "title": "CornyLuvSongz",
+    "artist": "AKA Ezzy",
+    "duration": 139.8
   },
   {
     "file": "CRANK - Slayyyter.mp3",
-    "duration": 175.83020408163264
+    "title": "CRANK",
+    "artist": "Slayyyter",
+    "duration": 175.8,
+    "lyrics": "lyrics/CRANK - Slayyyter.txt",
+    "syncedLyrics": "lyrics/CRANK - Slayyyter.lrc"
   },
   {
     "file": "cute thoughts under the scary winds - crxw.mp3",
-    "duration": 212.71510204081633
+    "title": "cute thoughts under the scary winds",
+    "artist": "crxw",
+    "duration": 212.7
   },
   {
     "file": "cycle of mortality - Jenn Liles.mp3",
-    "duration": 196.62367346938777
+    "title": "cycle of mortality",
+    "artist": "Jenn Liles",
+    "duration": 196.6,
+    "lyrics": "lyrics/cycle of mortality - Jenn Liles.txt",
+    "syncedLyrics": "lyrics/cycle of mortality - Jenn Liles.lrc"
   },
   {
     "file": "Dead Girls - Penelope Scott.mp3",
-    "duration": 199.60163265306122
+    "title": "Dead Girls",
+    "artist": "Penelope Scott",
+    "duration": 199.6,
+    "lyrics": "lyrics/Dead Girls - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Dead Girls - Penelope Scott.lrc"
   },
   {
     "file": "Dear Diary_ I wanna be a popstar! (Get famous, do drugs, make a lot of money and die young) - AKA Ezzy.mp3",
-    "duration": 140.06857142857143
+    "title": "Dear Diary: I wanna be a popstar! (Get famous, do drugs, make a lot of money and die young)",
+    "artist": "AKA Ezzy",
+    "duration": 140.1,
+    "lyrics": "lyrics/Dear Diary_ I wanna be a popstar! (Get famous, do drugs, make a lot of money and die young) - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/Dear Diary_ I wanna be a popstar! (Get famous, do drugs, make a lot of money and die young) - AKA Ezzy.lrc"
   },
   {
     "file": "Delicate, Petite & Other Things I'll Never Be - Against Me!.mp3",
-    "duration": 260.0489795918367
+    "title": "Delicate, Petite & Other Things I'll Never Be",
+    "artist": "Against Me!",
+    "duration": 260.0,
+    "lyrics": "lyrics/Delicate, Petite & Other Things I'll Never Be - Against Me!.txt",
+    "syncedLyrics": "lyrics/Delicate, Petite & Other Things I'll Never Be - Against Me!.lrc"
   },
   {
     "file": "DEVIL NOBODY - STOMACH BOOK, zombAe.mp3",
-    "duration": 226.50775510204082
+    "title": "DEVIL NOBODY",
+    "artist": "STOMACH BOOK, zombAe",
+    "duration": 226.5,
+    "lyrics": "lyrics/DEVIL NOBODY - STOMACH BOOK, zombAe.txt",
+    "syncedLyrics": "lyrics/DEVIL NOBODY - STOMACH BOOK, zombAe.lrc"
   },
   {
     "file": "DickTipz - AKA Ezzy.mp3",
-    "duration": 156.57795918367347
+    "title": "DickTipz",
+    "artist": "AKA Ezzy",
+    "duration": 156.6,
+    "lyrics": "lyrics/DickTipz - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/DickTipz - AKA Ezzy.lrc"
   },
   {
     "file": "Die 2 Forget - we are the dirt.mp3",
-    "duration": 191.81714285714287
+    "title": "Die 2 Forget",
+    "artist": "we are the dirt",
+    "duration": 191.8,
+    "lyrics": "lyrics/Die 2 Forget - we are the dirt.txt",
+    "syncedLyrics": "lyrics/Die 2 Forget - we are the dirt.lrc"
   },
   {
     "file": "DINNER! - femtanyl.mp3",
-    "duration": 136.48979591836735
+    "title": "DINNER!",
+    "artist": "femtanyl",
+    "duration": 136.5,
+    "lyrics": "lyrics/DINNER! - femtanyl.txt",
+    "syncedLyrics": "lyrics/DINNER! - femtanyl.lrc"
   },
   {
     "file": "DIVINE - STYXVII.mp3",
-    "duration": 212.71510204081633
+    "title": "DIVINE",
+    "artist": "STYXVII",
+    "duration": 212.7,
+    "lyrics": "lyrics/DIVINE - STYXVII.txt",
+    "syncedLyrics": "lyrics/DIVINE - STYXVII.lrc"
   },
   {
     "file": "do addicts make it to heaven_ - disoc8, wintr.mp3",
-    "duration": 132.8065306122449
+    "title": "do addicts make it to heaven?",
+    "artist": "disoc8, wintr",
+    "duration": 132.8,
+    "lyrics": "lyrics/do addicts make it to heaven_ - disoc8, wintr.txt",
+    "syncedLyrics": "lyrics/do addicts make it to heaven_ - disoc8, wintr.lrc"
   },
   {
     "file": "do you like me_ - Jenn Liles.mp3",
-    "duration": 193.14938775510205
+    "title": "do you like me?",
+    "artist": "Jenn Liles",
+    "duration": 193.1,
+    "lyrics": "lyrics/do you like me_ - Jenn Liles.txt",
+    "syncedLyrics": "lyrics/do you like me_ - Jenn Liles.lrc"
   },
   {
     "file": "DOGMATICA - femtanyl.mp3",
-    "duration": 135.81061224489795
+    "title": "DOGMATICA",
+    "artist": "femtanyl",
+    "duration": 135.8,
+    "lyrics": "lyrics/DOGMATICA - femtanyl.txt",
+    "syncedLyrics": "lyrics/DOGMATICA - femtanyl.lrc"
   },
   {
     "file": "drain - lieu.mp3",
-    "duration": 71.20979591836735
+    "title": "drain",
+    "artist": "lieu",
+    "duration": 71.2,
+    "lyrics": "lyrics/drain - lieu.txt",
+    "syncedLyrics": "lyrics/drain - lieu.lrc"
   },
   {
     "file": "DVP - PUP.mp3",
-    "duration": 149.08081632653062
+    "title": "DVP",
+    "artist": "PUP",
+    "duration": 149.1,
+    "lyrics": "lyrics/DVP - PUP.txt",
+    "syncedLyrics": "lyrics/DVP - PUP.lrc"
   },
   {
     "file": "Erica Western Teleport - Emperor X.mp3",
-    "duration": 214.80489795918368
+    "title": "Erica Western Teleport",
+    "artist": "Emperor X",
+    "duration": 214.8,
+    "lyrics": "lyrics/Erica Western Teleport - Emperor X.txt",
+    "syncedLyrics": "lyrics/Erica Western Teleport - Emperor X.lrc"
   },
   {
     "file": "ethereum - dj sleepover.mp3",
-    "duration": 118.7265306122449
+    "title": "ethereum",
+    "artist": "dj sleepover",
+    "duration": 118.7
   },
   {
     "file": "expectations (feat. Chappell Roan) - Olivia Rodrigo, Chappell Roan.mp3",
-    "duration": 223.58204081632653
+    "title": "expectations (feat. Chappell Roan)",
+    "artist": "Olivia Rodrigo, Chappell Roan",
+    "duration": 223.6,
+    "lyrics": "lyrics/expectations (feat. Chappell Roan) - Olivia Rodrigo, Chappell Roan.txt",
+    "syncedLyrics": "lyrics/expectations (feat. Chappell Roan) - Olivia Rodrigo, Chappell Roan.lrc"
   },
   {
     "file": "falling for you again - riuuk.mp3",
-    "duration": 81.89387755102041
+    "title": "falling for you again",
+    "artist": "riuuk",
+    "duration": 81.9
   },
   {
     "file": "Feel Better - Penelope Scott.mp3",
-    "duration": 252.70857142857142
+    "title": "Feel Better",
+    "artist": "Penelope Scott",
+    "duration": 252.7,
+    "lyrics": "lyrics/Feel Better - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Feel Better - Penelope Scott.lrc"
   },
   {
     "file": "FINAL GIRL - AKA Ezzy.mp3",
-    "duration": 197.66857142857143
+    "title": "FINAL GIRL",
+    "artist": "AKA Ezzy",
+    "duration": 197.7,
+    "lyrics": "lyrics/FINAL GIRL - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/FINAL GIRL - AKA Ezzy.lrc"
   },
   {
     "file": "FLAWLESS! - ZØMB.mp3",
-    "duration": 106.78857142857143
+    "title": "FLAWLESS!",
+    "artist": "ZØMB",
+    "duration": 106.8
   },
   {
     "file": "For When Grandma Meets Grandpa Again - The Flat Stanleys.mp3",
-    "duration": 229.87755102040816
+    "title": "For When Grandma Meets Grandpa Again",
+    "artist": "The Flat Stanleys",
+    "duration": 229.9,
+    "lyrics": "lyrics/For When Grandma Meets Grandpa Again - The Flat Stanleys.txt",
+    "syncedLyrics": "lyrics/For When Grandma Meets Grandpa Again - The Flat Stanleys.lrc"
   },
   {
     "file": "FUKOUNA GIRL - STOMACH BOOK.mp3",
-    "duration": 233.79591836734693
+    "title": "FUKOUNA GIRL",
+    "artist": "STOMACH BOOK",
+    "duration": 233.8,
+    "lyrics": "lyrics/FUKOUNA GIRL - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/FUKOUNA GIRL - STOMACH BOOK.lrc"
   },
   {
     "file": "GIRL HELL 1999 - femtanyl.mp3",
-    "duration": 145.8938775510204
+    "title": "GIRL HELL 1999",
+    "artist": "femtanyl",
+    "duration": 145.9,
+    "lyrics": "lyrics/GIRL HELL 1999 - femtanyl.txt",
+    "syncedLyrics": "lyrics/GIRL HELL 1999 - femtanyl.lrc"
   },
   {
     "file": "glitter ✩‧₊˚ - lexycat.mp3",
-    "duration": 216.11102040816326
+    "title": "glitter ✩‧₊˚",
+    "artist": "lexycat",
+    "duration": 216.1,
+    "lyrics": "lyrics/glitter ✩‧₊˚ - lexycat.txt",
+    "syncedLyrics": "lyrics/glitter ✩‧₊˚ - lexycat.lrc"
   },
   {
     "file": "Harvey - Alex G.mp3",
-    "duration": 98.66448979591837
+    "title": "Harvey",
+    "artist": "Alex G",
+    "duration": 98.7,
+    "lyrics": "lyrics/Harvey - Alex G.txt",
+    "syncedLyrics": "lyrics/Harvey - Alex G.lrc"
   },
   {
     "file": "HEAD UP - femtanyl.mp3",
-    "duration": 203.78122448979593
+    "title": "HEAD UP",
+    "artist": "femtanyl",
+    "duration": 203.8,
+    "lyrics": "lyrics/HEAD UP - femtanyl.txt",
+    "syncedLyrics": "lyrics/HEAD UP - femtanyl.lrc"
   },
   {
     "file": "help_urself_real_breakcore_v5 - jorj1357.mp3",
-    "duration": 161.38448979591837
+    "title": "help_urself_real_breakcore_v5",
+    "artist": "jorj1357",
+    "duration": 161.4
   },
   {
     "file": "Her Sinking Sun - Coma Cinema.mp3",
-    "duration": 153.3126530612245
+    "title": "Her Sinking Sun",
+    "artist": "Coma Cinema",
+    "duration": 153.3,
+    "lyrics": "lyrics/Her Sinking Sun - Coma Cinema.txt",
+    "syncedLyrics": "lyrics/Her Sinking Sun - Coma Cinema.lrc"
   },
   {
     "file": "hopeless - morgue.mp3",
-    "duration": 150.20408163265307
+    "title": "hopeless",
+    "artist": "morgue",
+    "duration": 150.2,
+    "lyrics": "lyrics/hopeless - morgue.txt",
+    "syncedLyrics": "lyrics/hopeless - morgue.lrc"
   },
   {
     "file": "HOTLINE - ZØMB.mp3",
-    "duration": 99.65714285714286
+    "title": "HOTLINE",
+    "artist": "ZØMB",
+    "duration": 99.7
   },
   {
     "file": "Huhhhhhh___ - AKA Ezzy.mp3",
-    "duration": 152.47673469387755
+    "title": "Huhhhhhh???",
+    "artist": "AKA Ezzy",
+    "duration": 152.5
   },
   {
     "file": "I _ Me _ Myself - Will Wood.mp3",
-    "duration": 291.7877551020408
+    "title": "I / Me / Myself",
+    "artist": "Will Wood",
+    "duration": 291.8,
+    "lyrics": "lyrics/I _ Me _ Myself - Will Wood.txt",
+    "syncedLyrics": "lyrics/I _ Me _ Myself - Will Wood.lrc"
   },
   {
     "file": "I Am the Grinch (feat. Fletcher Jones) - Tyler, The Creator, Fletcher Jones.mp3",
-    "duration": 157.93632653061223
+    "title": "I Am the Grinch (feat. Fletcher Jones)",
+    "artist": "Tyler, The Creator, Fletcher Jones",
+    "duration": 157.9,
+    "lyrics": "lyrics/I Am the Grinch (feat. Fletcher Jones) - Tyler, The Creator, Fletcher Jones.txt",
+    "syncedLyrics": "lyrics/I Am the Grinch (feat. Fletcher Jones) - Tyler, The Creator, Fletcher Jones.lrc"
   },
   {
     "file": "I Deserve to Bleed - Sushi Soucy.mp3",
-    "duration": 104.09795918367347
+    "title": "I Deserve to Bleed",
+    "artist": "Sushi Soucy",
+    "duration": 104.1,
+    "lyrics": "lyrics/I Deserve to Bleed - Sushi Soucy.txt",
+    "syncedLyrics": "lyrics/I Deserve to Bleed - Sushi Soucy.lrc"
   },
   {
     "file": "I Don't Care - VIOLENT VIRA.mp3",
-    "duration": 181.62938775510204
+    "title": "I Don't Care",
+    "artist": "VIOLENT VIRA",
+    "duration": 181.6,
+    "lyrics": "lyrics/I Don't Care - VIOLENT VIRA.txt",
+    "syncedLyrics": "lyrics/I Don't Care - VIOLENT VIRA.lrc"
   },
   {
     "file": "I Don't Even Smoke - Stick and Poke.mp3",
-    "duration": 136.6987755102041
+    "title": "I Don't Even Smoke",
+    "artist": "Stick and Poke",
+    "duration": 136.7,
+    "lyrics": "lyrics/I Don't Even Smoke - Stick and Poke.txt",
+    "syncedLyrics": "lyrics/I Don't Even Smoke - Stick and Poke.lrc"
   },
   {
     "file": "i lied on the the test at the doctor's office - alex caldwell.mp3",
-    "duration": 154.98448979591836
+    "title": "i lied on the the test at the doctor's office",
+    "artist": "alex caldwell",
+    "duration": 155.0,
+    "lyrics": "lyrics/i lied on the the test at the doctor's office - alex caldwell.txt",
+    "syncedLyrics": "lyrics/i lied on the the test at the doctor's office - alex caldwell.lrc"
   },
   {
     "file": "I Thought I Saw Your Face Today - She & Him.mp3",
-    "duration": 170.44897959183675
+    "title": "I Thought I Saw Your Face Today",
+    "artist": "She & Him",
+    "duration": 170.4,
+    "lyrics": "lyrics/I Thought I Saw Your Face Today - She & Him.txt",
+    "syncedLyrics": "lyrics/I Thought I Saw Your Face Today - She & Him.lrc"
   },
   {
     "file": "I Threw Glass at My Friend's Eyes and Now I'm on Probation - Destroy Boys.mp3",
-    "duration": 157.5183673469388
+    "title": "I Threw Glass at My Friend's Eyes and Now I'm on Probation",
+    "artist": "Destroy Boys",
+    "duration": 157.5,
+    "lyrics": "lyrics/I Threw Glass at My Friend's Eyes and Now I'm on Probation - Destroy Boys.txt",
+    "syncedLyrics": "lyrics/I Threw Glass at My Friend's Eyes and Now I'm on Probation - Destroy Boys.lrc"
   },
   {
     "file": "i wonder if she knows - stripped - loser_theorem.mp3",
-    "duration": 194.08979591836734
+    "title": "i wonder if she knows - stripped",
+    "artist": "loser_theorem",
+    "duration": 194.1,
+    "lyrics": "lyrics/i wonder if she knows - stripped - loser_theorem.txt",
+    "syncedLyrics": "lyrics/i wonder if she knows - stripped - loser_theorem.lrc"
   },
   {
     "file": "I'M A STAR! - ZØMB.mp3",
-    "duration": 113.03183673469388
+    "title": "I'M A STAR!",
+    "artist": "ZØMB",
+    "duration": 113.0
   },
   {
     "file": "i'm not crying you're crying - Pinkshift.mp3",
-    "duration": 170.44897959183675
+    "title": "i'm not crying you're crying",
+    "artist": "Pinkshift",
+    "duration": 170.4,
+    "lyrics": "lyrics/i'm not crying you're crying - Pinkshift.txt",
+    "syncedLyrics": "lyrics/i'm not crying you're crying - Pinkshift.lrc"
   },
   {
     "file": "IDOLiZER - STYXVII.mp3",
-    "duration": 153.20816326530613
+    "title": "IDOLiZER",
+    "artist": "STYXVII",
+    "duration": 153.2,
+    "lyrics": "lyrics/IDOLiZER - STYXVII.txt",
+    "syncedLyrics": "lyrics/IDOLiZER - STYXVII.lrc"
   },
   {
     "file": "IN DA DOGHOUSE - r u s s e l b u c k.mp3",
-    "duration": 154.74938775510205
+    "title": "IN DA DOGHOUSE",
+    "artist": "r u s s e l b u c k",
+    "duration": 154.7,
+    "lyrics": "lyrics/IN DA DOGHOUSE - r u s s e l b u c k.txt",
+    "syncedLyrics": "lyrics/IN DA DOGHOUSE - r u s s e l b u c k.lrc"
   },
   {
     "file": "It Almost Worked - TV Girl.mp3",
-    "duration": 152.08489795918368
+    "title": "It Almost Worked",
+    "artist": "TV Girl",
+    "duration": 152.1,
+    "lyrics": "lyrics/It Almost Worked - TV Girl.txt",
+    "syncedLyrics": "lyrics/It Almost Worked - TV Girl.lrc"
   },
   {
     "file": "IT'S TIME - femtanyl.mp3",
-    "duration": 127.42530612244897
+    "title": "IT'S TIME",
+    "artist": "femtanyl",
+    "duration": 127.4,
+    "lyrics": "lyrics/IT'S TIME - femtanyl.txt",
+    "syncedLyrics": "lyrics/IT'S TIME - femtanyl.lrc"
   },
   {
     "file": "ITSONLYAGIRLIFYOUCANHAVESEXWITHIT - STYXVII.mp3",
-    "duration": 163.57877551020408
+    "title": "ITSONLYAGIRLIFYOUCANHAVESEXWITHIT",
+    "artist": "STYXVII",
+    "duration": 163.6,
+    "lyrics": "lyrics/ITSONLYAGIRLIFYOUCANHAVESEXWITHIT - STYXVII.txt",
+    "syncedLyrics": "lyrics/ITSONLYAGIRLIFYOUCANHAVESEXWITHIT - STYXVII.lrc"
   },
   {
     "file": "it’s like i’m not even here - mthu.mp3",
-    "duration": 97.75020408163266
+    "title": "it’s like i’m not even here",
+    "artist": "mthu",
+    "duration": 97.8,
+    "lyrics": "lyrics/it’s like i’m not even here - mthu.txt",
+    "syncedLyrics": "lyrics/it’s like i’m not even here - mthu.lrc"
   },
   {
     "file": "Jack & Jill - Ear Pwr.mp3",
-    "duration": 178.36408163265307
+    "title": "Jack & Jill",
+    "artist": "Ear Pwr",
+    "duration": 178.4
   },
   {
     "file": "Jane! - The Long Faces.mp3",
-    "duration": 187.16734693877552
+    "title": "Jane!",
+    "artist": "The Long Faces",
+    "duration": 187.2,
+    "lyrics": "lyrics/Jane! - The Long Faces.txt",
+    "syncedLyrics": "lyrics/Jane! - The Long Faces.lrc"
   },
   {
     "file": "JUST BE COMPETENT - r u s s e l b u c k.mp3",
-    "duration": 156.55183673469386
+    "title": "JUST BE COMPETENT",
+    "artist": "r u s s e l b u c k",
+    "duration": 156.6,
+    "lyrics": "lyrics/JUST BE COMPETENT - r u s s e l b u c k.txt",
+    "syncedLyrics": "lyrics/JUST BE COMPETENT - r u s s e l b u c k.lrc"
   },
   {
     "file": "just leave me to bleed - usedcvnt.mp3",
-    "duration": 181.83836734693878
+    "title": "just leave me to bleed",
+    "artist": "usedcvnt",
+    "duration": 181.8
   },
   {
     "file": "K1LLFREE - Fresca.mp3",
-    "duration": 102.29551020408164
+    "title": "K1LLFREE",
+    "artist": "Fresca",
+    "duration": 102.3
   },
   {
     "file": "Kamala Harris - AKA Ezzy.mp3",
-    "duration": 177.31918367346938
+    "title": "Kamala Harris",
+    "artist": "AKA Ezzy",
+    "duration": 177.3
   },
   {
     "file": "KATAMARI - femtanyl.mp3",
-    "duration": 158.30204081632652
+    "title": "KATAMARI",
+    "artist": "femtanyl",
+    "duration": 158.3,
+    "lyrics": "lyrics/KATAMARI - femtanyl.txt",
+    "syncedLyrics": "lyrics/KATAMARI - femtanyl.lrc"
   },
   {
     "file": "leaveamsg - morgue.mp3",
-    "duration": 158.82448979591837
+    "title": "leaveamsg",
+    "artist": "morgue",
+    "duration": 158.8,
+    "lyrics": "lyrics/leaveamsg - morgue.txt",
+    "syncedLyrics": "lyrics/leaveamsg - morgue.lrc"
   },
   {
     "file": "Let's Go Gambling! - FEM&M.mp3",
-    "duration": 147.09551020408162
+    "title": "Let's Go Gambling!",
+    "artist": "FEM&M",
+    "duration": 147.1,
+    "lyrics": "lyrics/Let's Go Gambling! - FEM&M.txt",
+    "syncedLyrics": "lyrics/Let's Go Gambling! - FEM&M.lrc"
   },
   {
     "file": "LETS CONNECT! - ZØMB.mp3",
-    "duration": 80.71836734693878
+    "title": "LETS CONNECT!",
+    "artist": "ZØMB",
+    "duration": 80.7,
+    "lyrics": "lyrics/LETS CONNECT! - ZØMB.txt",
+    "syncedLyrics": "lyrics/LETS CONNECT! - ZØMB.lrc"
   },
   {
     "file": "life flashing before my eyes - ivorydespair.mp3",
-    "duration": 205.374693877551
+    "title": "life flashing before my eyes",
+    "artist": "ivorydespair",
+    "duration": 205.4
   },
   {
     "file": "limited in love - usedcvnt, AKIBA.mp3",
-    "duration": 172.40816326530611
+    "title": "limited in love",
+    "artist": "usedcvnt, AKIBA",
+    "duration": 172.4
   },
   {
     "file": "Literal Legend - Ayesha Erotica.mp3",
-    "duration": 164.83265306122448
+    "title": "Literal Legend",
+    "artist": "Ayesha Erotica",
+    "duration": 164.8,
+    "lyrics": "lyrics/Literal Legend - Ayesha Erotica.txt",
+    "syncedLyrics": "lyrics/Literal Legend - Ayesha Erotica.lrc"
   },
   {
     "file": "Lolcow - Penelope Scott.mp3",
-    "duration": 333.9755102040816
+    "title": "Lolcow",
+    "artist": "Penelope Scott",
+    "duration": 334.0,
+    "lyrics": "lyrics/Lolcow - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Lolcow - Penelope Scott.lrc"
   },
   {
     "file": "Lost Umbrella - INABAKUMORI.mp3",
-    "duration": 204.59102040816327
+    "title": "Lost Umbrella",
+    "artist": "INABAKUMORI",
+    "duration": 204.6,
+    "lyrics": "lyrics/Lost Umbrella - INABAKUMORI.txt",
+    "syncedLyrics": "lyrics/Lost Umbrella - INABAKUMORI.lrc"
   },
   {
     "file": "Love Zombie - FEM&M.mp3",
-    "duration": 155.42857142857142
+    "title": "Love Zombie",
+    "artist": "FEM&M",
+    "duration": 155.4,
+    "lyrics": "lyrics/Love Zombie - FEM&M.txt",
+    "syncedLyrics": "lyrics/Love Zombie - FEM&M.lrc"
   },
   {
     "file": "LOVESICK, CANNIBAL! - femtanyl, takihasdied.mp3",
-    "duration": 116.89795918367346
+    "title": "LOVESICK, CANNIBAL!",
+    "artist": "femtanyl, takihasdied",
+    "duration": 116.9,
+    "lyrics": "lyrics/LOVESICK, CANNIBAL! - femtanyl, takihasdied.txt",
+    "syncedLyrics": "lyrics/LOVESICK, CANNIBAL! - femtanyl, takihasdied.lrc"
   },
   {
     "file": "M3 N MIN3 - femtanyl, Danny Brown.mp3",
-    "duration": 131.26530612244898
+    "title": "M3 N MIN3",
+    "artist": "femtanyl, Danny Brown",
+    "duration": 131.3,
+    "lyrics": "lyrics/M3 N MIN3 - femtanyl, Danny Brown.txt",
+    "syncedLyrics": "lyrics/M3 N MIN3 - femtanyl, Danny Brown.lrc"
   },
   {
     "file": "M@GICAL CURE! LOVE SHOT! (feat. Hatsune Miku) - SAWTOWNE, Hatsune Miku.mp3",
-    "duration": 202.5795918367347
+    "title": "M@GICAL CURE! LOVE SHOT! (feat. Hatsune Miku)",
+    "artist": "SAWTOWNE, Hatsune Miku",
+    "duration": 202.6,
+    "lyrics": "lyrics/M@GICAL CURE! LOVE SHOT! (feat. Hatsune Miku) - SAWTOWNE, Hatsune Miku.txt",
+    "syncedLyrics": "lyrics/M@GICAL CURE! LOVE SHOT! (feat. Hatsune Miku) - SAWTOWNE, Hatsune Miku.lrc"
   },
   {
     "file": "Magenta Placenta - Gezebelle Gaburgably.mp3",
-    "duration": 317.83183673469387
+    "title": "Magenta Placenta",
+    "artist": "Gezebelle Gaburgably",
+    "duration": 317.8,
+    "lyrics": "lyrics/Magenta Placenta - Gezebelle Gaburgably.txt",
+    "syncedLyrics": "lyrics/Magenta Placenta - Gezebelle Gaburgably.lrc"
   },
   {
     "file": "MAGFEST - femtanyl.mp3",
-    "duration": 194.40326530612245
+    "title": "MAGFEST",
+    "artist": "femtanyl",
+    "duration": 194.4,
+    "lyrics": "lyrics/MAGFEST - femtanyl.txt",
+    "syncedLyrics": "lyrics/MAGFEST - femtanyl.lrc"
   },
   {
     "file": "MAKE A SCENE! - ZØMB.mp3",
-    "duration": 93.67510204081633
+    "title": "MAKE A SCENE!",
+    "artist": "ZØMB",
+    "duration": 93.7
   },
   {
     "file": "making calls - Jenn Liles.mp3",
-    "duration": 212.7412244897959
+    "title": "making calls",
+    "artist": "Jenn Liles",
+    "duration": 212.7
   },
   {
     "file": "MAN BITES DOG - femtanyl.mp3",
-    "duration": 228.1273469387755
+    "title": "MAN BITES DOG",
+    "artist": "femtanyl",
+    "duration": 228.1,
+    "lyrics": "lyrics/MAN BITES DOG - femtanyl.txt",
+    "syncedLyrics": "lyrics/MAN BITES DOG - femtanyl.lrc"
   },
   {
     "file": "Me And My Madness - Heavenly.mp3",
-    "duration": 172.90448979591838
+    "title": "Me And My Madness",
+    "artist": "Heavenly",
+    "duration": 172.9,
+    "lyrics": "lyrics/Me And My Madness - Heavenly.txt",
+    "syncedLyrics": "lyrics/Me And My Madness - Heavenly.lrc"
   },
   {
     "file": "memory raw - Tommy Ragen, tommy ragen archive.mp3",
-    "duration": 129.6457142857143
+    "title": "memory raw",
+    "artist": "Tommy Ragen, tommy ragen archive",
+    "duration": 129.6
   },
   {
     "file": "Meteor Shower - Cavetown.mp3",
-    "duration": 265.09061224489795
+    "title": "Meteor Shower",
+    "artist": "Cavetown",
+    "duration": 265.1,
+    "lyrics": "lyrics/Meteor Shower - Cavetown.txt",
+    "syncedLyrics": "lyrics/Meteor Shower - Cavetown.lrc"
   },
   {
     "file": "mistake - lots of hands.mp3",
-    "duration": 165.51183673469387
+    "title": "mistake",
+    "artist": "lots of hands",
+    "duration": 165.5,
+    "lyrics": "lyrics/mistake - lots of hands.txt",
+    "syncedLyrics": "lyrics/mistake - lots of hands.lrc"
   },
   {
     "file": "MURDER EVERY 1 U KNOW! - femtanyl, takihasdied.mp3",
-    "duration": 125.17877551020408
+    "title": "MURDER EVERY 1 U KNOW!",
+    "artist": "femtanyl, takihasdied",
+    "duration": 125.2,
+    "lyrics": "lyrics/MURDER EVERY 1 U KNOW! - femtanyl, takihasdied.txt",
+    "syncedLyrics": "lyrics/MURDER EVERY 1 U KNOW! - femtanyl, takihasdied.lrc"
   },
   {
     "file": "My Darling Dopamine - Days N Daze.mp3",
-    "duration": 202.10938775510203
+    "title": "My Darling Dopamine",
+    "artist": "Days N Daze",
+    "duration": 202.1,
+    "lyrics": "lyrics/My Darling Dopamine - Days N Daze.txt",
+    "syncedLyrics": "lyrics/My Darling Dopamine - Days N Daze.lrc"
   },
   {
     "file": "My Moon My Man - Feist.mp3",
-    "duration": 228.4408163265306
+    "title": "My Moon My Man",
+    "artist": "Feist",
+    "duration": 228.4,
+    "lyrics": "lyrics/My Moon My Man - Feist.txt",
+    "syncedLyrics": "lyrics/My Moon My Man - Feist.lrc"
   },
   {
     "file": "My Own Summer (Shove It) - Deftones.mp3",
-    "duration": 215.58857142857144
+    "title": "My Own Summer (Shove It)",
+    "artist": "Deftones",
+    "duration": 215.6,
+    "lyrics": "lyrics/My Own Summer (Shove It) - Deftones.txt",
+    "syncedLyrics": "lyrics/My Own Summer (Shove It) - Deftones.lrc"
   },
   {
     "file": "NASTYWERKKKK! - femtanyl, ISSBROKIE.mp3",
-    "duration": 139.2065306122449
+    "title": "NASTYWERKKKK!",
+    "artist": "femtanyl, ISSBROKIE",
+    "duration": 139.2,
+    "lyrics": "lyrics/NASTYWERKKKK! - femtanyl, ISSBROKIE.txt",
+    "syncedLyrics": "lyrics/NASTYWERKKKK! - femtanyl, ISSBROKIE.lrc"
   },
   {
     "file": "NEW MAGIC WAND - Tyler, The Creator.mp3",
-    "duration": 195.42204081632653
+    "title": "NEW MAGIC WAND",
+    "artist": "Tyler, The Creator",
+    "duration": 195.4,
+    "lyrics": "lyrics/NEW MAGIC WAND - Tyler, The Creator.txt",
+    "syncedLyrics": "lyrics/NEW MAGIC WAND - Tyler, The Creator.lrc"
   },
   {
     "file": "New Recording 43 - loser_theorem.mp3",
-    "duration": 278.46530612244896
+    "title": "New Recording 43",
+    "artist": "loser_theorem",
+    "duration": 278.5,
+    "lyrics": "lyrics/New Recording 43 - loser_theorem.txt"
   },
   {
     "file": "Nicole Kidman - ADÉLA.mp3",
-    "duration": 181.36816326530612
+    "title": "Nicole Kidman",
+    "artist": "ADÉLA",
+    "duration": 181.4,
+    "lyrics": "lyrics/Nicole Kidman - ADÉLA.txt",
+    "syncedLyrics": "lyrics/Nicole Kidman - ADÉLA.lrc"
   },
   {
     "file": "Nights Like These - Pigeon Pit.mp3",
-    "duration": 121.93959183673469
+    "title": "Nights Like These",
+    "artist": "Pigeon Pit",
+    "duration": 121.9,
+    "lyrics": "lyrics/Nights Like These - Pigeon Pit.txt",
+    "syncedLyrics": "lyrics/Nights Like These - Pigeon Pit.lrc"
   },
   {
     "file": "NO STRINGS ATTACHED - ZØMB.mp3",
-    "duration": 82.44244897959183
+    "title": "NO STRINGS ATTACHED",
+    "artist": "ZØMB",
+    "duration": 82.4
   },
   {
     "file": "not a twink - akezu.mp3",
-    "duration": 157.1265306122449
+    "title": "not a twink",
+    "artist": "akezu",
+    "duration": 157.1,
+    "lyrics": "lyrics/not a twink - akezu.txt",
+    "syncedLyrics": "lyrics/not a twink - akezu.lrc"
   },
   {
     "file": "Obsessica - Malcolm Todd.mp3",
-    "duration": 219.5069387755102
+    "title": "Obsessica",
+    "artist": "Malcolm Todd",
+    "duration": 219.5,
+    "lyrics": "lyrics/Obsessica - Malcolm Todd.txt",
+    "syncedLyrics": "lyrics/Obsessica - Malcolm Todd.lrc"
   },
   {
     "file": "OFFLINE! - Fresca.mp3",
-    "duration": 171.5722448979592
+    "title": "OFFLINE!",
+    "artist": "Fresca",
+    "duration": 171.6
   },
   {
     "file": "Over & Over - Rio Romeo.mp3",
-    "duration": 100.23183673469387
+    "title": "Over & Over",
+    "artist": "Rio Romeo",
+    "duration": 100.2,
+    "lyrics": "lyrics/Over & Over - Rio Romeo.txt",
+    "syncedLyrics": "lyrics/Over & Over - Rio Romeo.lrc"
   },
   {
     "file": "P3T - femtanyl.mp3",
-    "duration": 102.89632653061224
+    "title": "P3T",
+    "artist": "femtanyl",
+    "duration": 102.9,
+    "lyrics": "lyrics/P3T - femtanyl.txt",
+    "syncedLyrics": "lyrics/P3T - femtanyl.lrc"
   },
   {
     "file": "Paparazzi (Dubstep) - Slowed - Alximo.mp3",
-    "duration": 178.39020408163265
+    "title": "Paparazzi (Dubstep) - Slowed",
+    "artist": "Alximo",
+    "duration": 178.4,
+    "lyrics": "lyrics/Paparazzi (Dubstep) - Slowed - Alximo.txt",
+    "syncedLyrics": "lyrics/Paparazzi (Dubstep) - Slowed - Alximo.lrc"
   },
   {
     "file": "Paper Dolls - STOMACH BOOK.mp3",
-    "duration": 228.62367346938777
+    "title": "Paper Dolls",
+    "artist": "STOMACH BOOK",
+    "duration": 228.6,
+    "lyrics": "lyrics/Paper Dolls - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/Paper Dolls - STOMACH BOOK.lrc"
   },
   {
     "file": "Parallel Universe Shifter - Camellia.mp3",
-    "duration": 429.58367346938775
+    "title": "Parallel Universe Shifter",
+    "artist": "Camellia",
+    "duration": 429.6,
+    "lyrics": "lyrics/Parallel Universe Shifter - Camellia.txt"
   },
   {
     "file": "Paralytic States - Against Me!.mp3",
-    "duration": 192.6791836734694
+    "title": "Paralytic States",
+    "artist": "Against Me!",
+    "duration": 192.7,
+    "lyrics": "lyrics/Paralytic States - Against Me!.txt",
+    "syncedLyrics": "lyrics/Paralytic States - Against Me!.lrc"
   },
   {
     "file": "Peel - Weakened Friends.mp3",
-    "duration": 147.35673469387754
+    "title": "Peel",
+    "artist": "Weakened Friends",
+    "duration": 147.4,
+    "lyrics": "lyrics/Peel - Weakened Friends.txt",
+    "syncedLyrics": "lyrics/Peel - Weakened Friends.lrc"
   },
   {
     "file": "Philadelphia, Don't You Haunt Me - Cyberbully Mom Club.mp3",
-    "duration": 144.3004081632653
+    "title": "Philadelphia, Don't You Haunt Me",
+    "artist": "Cyberbully Mom Club",
+    "duration": 144.3,
+    "lyrics": "lyrics/Philadelphia, Don't You Haunt Me - Cyberbully Mom Club.txt",
+    "syncedLyrics": "lyrics/Philadelphia, Don't You Haunt Me - Cyberbully Mom Club.lrc"
   },
   {
     "file": "PLS JUST SUFF3R - Fresca.mp3",
-    "duration": 131.7616326530612
+    "title": "PLS JUST SUFF3R",
+    "artist": "Fresca",
+    "duration": 131.8
   },
   {
     "file": "Plucked - Destroy Boys.mp3",
-    "duration": 191.3991836734694
+    "title": "Plucked",
+    "artist": "Destroy Boys",
+    "duration": 191.4,
+    "lyrics": "lyrics/Plucked - Destroy Boys.txt",
+    "syncedLyrics": "lyrics/Plucked - Destroy Boys.lrc"
   },
   {
     "file": "PPMC - AKA Ezzy.mp3",
-    "duration": 167.2881632653061
+    "title": "PPMC",
+    "artist": "AKA Ezzy",
+    "duration": 167.3,
+    "lyrics": "lyrics/PPMC - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/PPMC - AKA Ezzy.lrc"
   },
   {
     "file": "Predictable Shame - Gezebelle Gaburgably.mp3",
-    "duration": 163.78775510204082
+    "title": "Predictable Shame",
+    "artist": "Gezebelle Gaburgably",
+    "duration": 163.8,
+    "lyrics": "lyrics/Predictable Shame - Gezebelle Gaburgably.txt",
+    "syncedLyrics": "lyrics/Predictable Shame - Gezebelle Gaburgably.lrc"
   },
   {
     "file": "Pretend - alex_g_offline.mp3",
-    "duration": 360.0718367346939
+    "title": "Pretend",
+    "artist": "alex_g_offline",
+    "duration": 360.1,
+    "lyrics": "lyrics/Pretend - alex_g_offline.txt",
+    "syncedLyrics": "lyrics/Pretend - alex_g_offline.lrc"
   },
   {
     "file": "PUSH UR T3MPRR - femtanyl.mp3",
-    "duration": 148.71510204081633
+    "title": "PUSH UR T3MPRR",
+    "artist": "femtanyl",
+    "duration": 148.7,
+    "lyrics": "lyrics/PUSH UR T3MPRR - femtanyl.txt",
+    "syncedLyrics": "lyrics/PUSH UR T3MPRR - femtanyl.lrc"
   },
   {
     "file": "Quarter Pounder - Gezebelle Gaburgably.mp3",
-    "duration": 224.0
+    "title": "Quarter Pounder",
+    "artist": "Gezebelle Gaburgably",
+    "duration": 224.0,
+    "lyrics": "lyrics/Quarter Pounder - Gezebelle Gaburgably.txt",
+    "syncedLyrics": "lyrics/Quarter Pounder - Gezebelle Gaburgably.lrc"
   },
   {
     "file": "quiet on set - Jenn Liles.mp3",
-    "duration": 276.06204081632654
+    "title": "quiet on set",
+    "artist": "Jenn Liles",
+    "duration": 276.1,
+    "lyrics": "lyrics/quiet on set - Jenn Liles.txt",
+    "syncedLyrics": "lyrics/quiet on set - Jenn Liles.lrc"
   },
   {
     "file": "Re-Do - Modern Baseball.mp3",
-    "duration": 129.46285714285713
+    "title": "Re-Do",
+    "artist": "Modern Baseball",
+    "duration": 129.5,
+    "lyrics": "lyrics/Re-Do - Modern Baseball.txt",
+    "syncedLyrics": "lyrics/Re-Do - Modern Baseball.lrc"
   },
   {
     "file": "Rest In Peace, Kobe Bryant - AKA Ezzy.mp3",
-    "duration": 110.44571428571429
+    "title": "Rest In Peace, Kobe Bryant",
+    "artist": "AKA Ezzy",
+    "duration": 110.4,
+    "lyrics": "lyrics/Rest In Peace, Kobe Bryant - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/Rest In Peace, Kobe Bryant - AKA Ezzy.lrc"
   },
   {
     "file": "Road Kill - Lalleshwari (Katie Jane Garside).mp3",
-    "duration": 279.82367346938776
+    "title": "Road Kill",
+    "artist": "Lalleshwari (Katie Jane Garside)",
+    "duration": 279.8,
+    "lyrics": "lyrics/Road Kill - Lalleshwari (Katie Jane Garside).txt",
+    "syncedLyrics": "lyrics/Road Kill - Lalleshwari (Katie Jane Garside).lrc"
   },
   {
     "file": "Rät - Penelope Scott.mp3",
-    "duration": 194.2465306122449
+    "title": "Rät",
+    "artist": "Penelope Scott",
+    "duration": 194.2,
+    "lyrics": "lyrics/Rät - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Rät - Penelope Scott.lrc"
   },
   {
     "file": "Saccharine - VIOLENT VIRA.mp3",
-    "duration": 192.49632653061224
+    "title": "Saccharine",
+    "artist": "VIOLENT VIRA",
+    "duration": 192.5,
+    "lyrics": "lyrics/Saccharine - VIOLENT VIRA.txt",
+    "syncedLyrics": "lyrics/Saccharine - VIOLENT VIRA.lrc"
   },
   {
     "file": "See You Again (feat. Kali Uchis) - Tyler, The Creator, Kali Uchis.mp3",
-    "duration": 180.5061224489796
+    "title": "See You Again (feat. Kali Uchis)",
+    "artist": "Tyler, The Creator, Kali Uchis",
+    "duration": 180.5,
+    "lyrics": "lyrics/See You Again (feat. Kali Uchis) - Tyler, The Creator, Kali Uchis.txt",
+    "syncedLyrics": "lyrics/See You Again (feat. Kali Uchis) - Tyler, The Creator, Kali Uchis.lrc"
   },
   {
     "file": "Selected Ancient Whiskers - C418.mp3",
-    "duration": 325.19836734693877
+    "title": "Selected Ancient Whiskers",
+    "artist": "C418",
+    "duration": 325.2
   },
   {
     "file": "Self Care - Penelope Scott.mp3",
-    "duration": 83.30448979591837
+    "title": "Self Care",
+    "artist": "Penelope Scott",
+    "duration": 83.3,
+    "lyrics": "lyrics/Self Care - Penelope Scott.txt",
+    "syncedLyrics": "lyrics/Self Care - Penelope Scott.lrc"
   },
   {
     "file": "Self-Loathing - Days N Daze.mp3",
-    "duration": 167.10530612244898
+    "title": "Self-Loathing",
+    "artist": "Days N Daze",
+    "duration": 167.1,
+    "lyrics": "lyrics/Self-Loathing - Days N Daze.txt",
+    "syncedLyrics": "lyrics/Self-Loathing - Days N Daze.lrc"
   },
   {
     "file": "Seven Minutes in Heaven - Mindless Self Indulgence.mp3",
-    "duration": 134.0604081632653
+    "title": "Seven Minutes in Heaven",
+    "artist": "Mindless Self Indulgence",
+    "duration": 134.1,
+    "lyrics": "lyrics/Seven Minutes in Heaven - Mindless Self Indulgence.txt",
+    "syncedLyrics": "lyrics/Seven Minutes in Heaven - Mindless Self Indulgence.lrc"
   },
   {
     "file": "SHESHOMELESS - Fresca.mp3",
-    "duration": 121.78285714285714
+    "title": "SHESHOMELESS",
+    "artist": "Fresca",
+    "duration": 121.8
   },
   {
     "file": "SHOWS YOU THE WAY TO THE HIWAY - femtanyl.mp3",
-    "duration": 163.00408163265305
+    "title": "SHOWS YOU THE WAY TO THE HIWAY",
+    "artist": "femtanyl",
+    "duration": 163.0,
+    "lyrics": "lyrics/SHOWS YOU THE WAY TO THE HIWAY - femtanyl.txt",
+    "syncedLyrics": "lyrics/SHOWS YOU THE WAY TO THE HIWAY - femtanyl.lrc"
   },
   {
     "file": "Sick Beat - Kero Kero Bonito.mp3",
-    "duration": 179.38285714285715
+    "title": "Sick Beat",
+    "artist": "Kero Kero Bonito",
+    "duration": 179.4,
+    "lyrics": "lyrics/Sick Beat - Kero Kero Bonito.txt",
+    "syncedLyrics": "lyrics/Sick Beat - Kero Kero Bonito.lrc"
   },
   {
     "file": "SICK OF IT - femtanyl.mp3",
-    "duration": 190.22367346938776
+    "title": "SICK OF IT",
+    "artist": "femtanyl",
+    "duration": 190.2,
+    "lyrics": "lyrics/SICK OF IT - femtanyl.txt",
+    "syncedLyrics": "lyrics/SICK OF IT - femtanyl.lrc"
   },
   {
     "file": "SICK SICK SICK - STOMACH BOOK.mp3",
-    "duration": 189.49224489795918
+    "title": "SICK SICK SICK",
+    "artist": "STOMACH BOOK",
+    "duration": 189.5,
+    "lyrics": "lyrics/SICK SICK SICK - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/SICK SICK SICK - STOMACH BOOK.lrc"
   },
   {
     "file": "SLEEP DEPRIVED - Fresca.mp3",
-    "duration": 122.90612244897959
+    "title": "SLEEP DEPRIVED",
+    "artist": "Fresca",
+    "duration": 122.9
   },
   {
     "file": "Someone Somewhere Somehow - Super Whatevr.mp3",
-    "duration": 215.56244897959184
+    "title": "Someone Somewhere Somehow",
+    "artist": "Super Whatevr",
+    "duration": 215.6,
+    "lyrics": "lyrics/Someone Somewhere Somehow - Super Whatevr.txt",
+    "syncedLyrics": "lyrics/Someone Somewhere Somehow - Super Whatevr.lrc"
   },
   {
     "file": "Sometimes... - Tyler, The Creator.mp3",
-    "duration": 36.23183673469388
+    "title": "Sometimes...",
+    "artist": "Tyler, The Creator",
+    "duration": 36.2,
+    "lyrics": "lyrics/Sometimes... - Tyler, The Creator.txt",
+    "syncedLyrics": "lyrics/Sometimes... - Tyler, The Creator.lrc"
   },
   {
     "file": "sorry mom, i'm making breakcore xd - usedcvnt.mp3",
-    "duration": 115.59183673469387
+    "title": "sorry mom, i'm making breakcore xd",
+    "artist": "usedcvnt",
+    "duration": 115.6
   },
   {
     "file": "spacehey on my mind - elctrnc_sed__, matascoo, NXTY.mp3",
-    "duration": 122.69714285714285
+    "title": "spacehey on my mind",
+    "artist": "elctrnc/sed:/, matascoo, NXTY",
+    "duration": 122.7
   },
   {
     "file": "SR20DET - Blksmiith.mp3",
-    "duration": 278.3608163265306
+    "title": "SR20DET",
+    "artist": "Blksmiith",
+    "duration": 278.4,
+    "lyrics": "lyrics/SR20DET - Blksmiith.txt"
   },
   {
     "file": "stepping stone stepping stone stepping stone - pupsies.mp3",
-    "duration": 173.0612244897959
+    "title": "stepping stone stepping stone stepping stone",
+    "artist": "pupsies",
+    "duration": 173.1,
+    "lyrics": "lyrics/stepping stone stepping stone stepping stone - pupsies.txt",
+    "syncedLyrics": "lyrics/stepping stone stepping stone stepping stone - pupsies.lrc"
   },
   {
     "file": "Strangers - Apes of the State.mp3",
-    "duration": 245.15918367346939
+    "title": "Strangers",
+    "artist": "Apes of the State",
+    "duration": 245.2,
+    "lyrics": "lyrics/Strangers - Apes of the State.txt",
+    "syncedLyrics": "lyrics/Strangers - Apes of the State.lrc"
   },
   {
     "file": "Stuffed Animals - Gezebelle Gaburgably.mp3",
-    "duration": 191.47755102040816
+    "title": "Stuffed Animals",
+    "artist": "Gezebelle Gaburgably",
+    "duration": 191.5,
+    "lyrics": "lyrics/Stuffed Animals - Gezebelle Gaburgably.txt",
+    "syncedLyrics": "lyrics/Stuffed Animals - Gezebelle Gaburgably.lrc"
   },
   {
     "file": "Taking What's Not Yours - TV Girl.mp3",
-    "duration": 205.97551020408164
+    "title": "Taking What's Not Yours",
+    "artist": "TV Girl",
+    "duration": 206.0,
+    "lyrics": "lyrics/Taking What's Not Yours - TV Girl.txt",
+    "syncedLyrics": "lyrics/Taking What's Not Yours - TV Girl.lrc"
   },
   {
     "file": "Tears Over Beers - Modern Baseball.mp3",
-    "duration": 169.3257142857143
+    "title": "Tears Over Beers",
+    "artist": "Modern Baseball",
+    "duration": 169.3,
+    "lyrics": "lyrics/Tears Over Beers - Modern Baseball.txt",
+    "syncedLyrics": "lyrics/Tears Over Beers - Modern Baseball.lrc"
   },
   {
     "file": "Thailand Ladyboy (Interlude) - AKA Ezzy.mp3",
-    "duration": 133.95591836734692
+    "title": "Thailand Ladyboy (Interlude)",
+    "artist": "AKA Ezzy",
+    "duration": 134.0,
+    "lyrics": "lyrics/Thailand Ladyboy (Interlude) - AKA Ezzy.txt",
+    "syncedLyrics": "lyrics/Thailand Ladyboy (Interlude) - AKA Ezzy.lrc"
   },
   {
     "file": "Thanks Kathryn Obvious - kitty ray.mp3",
-    "duration": 152.0065306122449
+    "title": "Thanks Kathryn Obvious",
+    "artist": "kitty ray",
+    "duration": 152.0,
+    "lyrics": "lyrics/Thanks Kathryn Obvious - kitty ray.txt",
+    "syncedLyrics": "lyrics/Thanks Kathryn Obvious - kitty ray.lrc"
   },
   {
     "file": "That's Like - cupcakKe.mp3",
-    "duration": 111.6995918367347
+    "title": "That's Like",
+    "artist": "cupcakKe",
+    "duration": 111.7,
+    "lyrics": "lyrics/That's Like - cupcakKe.txt",
+    "syncedLyrics": "lyrics/That's Like - cupcakKe.lrc"
   },
   {
     "file": "The 30th - Billie Eilish.mp3",
-    "duration": 216.52897959183673
+    "title": "The 30th",
+    "artist": "Billie Eilish",
+    "duration": 216.5,
+    "lyrics": "lyrics/The 30th - Billie Eilish.txt",
+    "syncedLyrics": "lyrics/The 30th - Billie Eilish.lrc"
   },
   {
     "file": "the cure - Olivia Rodrigo.mp3",
-    "duration": 297.0383673469388
+    "title": "the cure",
+    "artist": "Olivia Rodrigo",
+    "duration": 297.0,
+    "lyrics": "lyrics/the cure - Olivia Rodrigo.txt",
+    "syncedLyrics": "lyrics/the cure - Olivia Rodrigo.lrc"
   },
   {
     "file": "The Red Means I Love You - Madds Buckley.mp3",
-    "duration": 234.08326530612246
+    "title": "The Red Means I Love You",
+    "artist": "Madds Buckley",
+    "duration": 234.1,
+    "lyrics": "lyrics/The Red Means I Love You - Madds Buckley.txt",
+    "syncedLyrics": "lyrics/The Red Means I Love You - Madds Buckley.lrc"
   },
   {
     "file": "THE WALL - femtanyl.mp3",
-    "duration": 121.86122448979592
+    "title": "THE WALL",
+    "artist": "femtanyl",
+    "duration": 121.9,
+    "lyrics": "lyrics/THE WALL - femtanyl.txt",
+    "syncedLyrics": "lyrics/THE WALL - femtanyl.lrc"
   },
   {
     "file": "this body means nothing to me - Shrimp.mp3",
-    "duration": 131.5265306122449
+    "title": "this body means nothing to me",
+    "artist": "Shrimp",
+    "duration": 131.5,
+    "lyrics": "lyrics/this body means nothing to me - Shrimp.txt",
+    "syncedLyrics": "lyrics/this body means nothing to me - Shrimp.lrc"
   },
   {
     "file": "Tomorrow - Tyler, The Creator.mp3",
-    "duration": 183.04
+    "title": "Tomorrow",
+    "artist": "Tyler, The Creator",
+    "duration": 183.0,
+    "lyrics": "lyrics/Tomorrow - Tyler, The Creator.txt",
+    "syncedLyrics": "lyrics/Tomorrow - Tyler, The Creator.lrc"
   },
   {
     "file": "total jealous void - usedcvnt.mp3",
-    "duration": 182.96163265306123
+    "title": "total jealous void",
+    "artist": "usedcvnt",
+    "duration": 183.0
   },
   {
     "file": "tower of memories - ivri.mp3",
-    "duration": 208.58775510204083
+    "title": "tower of memories",
+    "artist": "ivri",
+    "duration": 208.6,
+    "lyrics": "lyrics/tower of memories - ivri.txt",
+    "syncedLyrics": "lyrics/tower of memories - ivri.lrc"
   },
   {
     "file": "Tragedy - STOMACH BOOK.mp3",
-    "duration": 333.29632653061225
+    "title": "Tragedy",
+    "artist": "STOMACH BOOK",
+    "duration": 333.3,
+    "lyrics": "lyrics/Tragedy - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/Tragedy - STOMACH BOOK.lrc"
   },
   {
     "file": "Trees - McCafferty.mp3",
-    "duration": 183.17061224489797
+    "title": "Trees",
+    "artist": "McCafferty",
+    "duration": 183.2,
+    "lyrics": "lyrics/Trees - McCafferty.txt",
+    "syncedLyrics": "lyrics/Trees - McCafferty.lrc"
   },
   {
     "file": "Trees II - McCafferty.mp3",
-    "duration": 215.0661224489796
+    "title": "Trees II",
+    "artist": "McCafferty",
+    "duration": 215.1,
+    "lyrics": "lyrics/Trees II - McCafferty.txt",
+    "syncedLyrics": "lyrics/Trees II - McCafferty.lrc"
   },
   {
     "file": "Trees III - McCafferty.mp3",
-    "duration": 224.07836734693876
+    "title": "Trees III",
+    "artist": "McCafferty",
+    "duration": 224.1,
+    "lyrics": "lyrics/Trees III - McCafferty.txt",
+    "syncedLyrics": "lyrics/Trees III - McCafferty.lrc"
   },
   {
     "file": "Vampire Empire - Big Thief.mp3",
-    "duration": 192.75755102040816
+    "title": "Vampire Empire",
+    "artist": "Big Thief",
+    "duration": 192.8,
+    "lyrics": "lyrics/Vampire Empire - Big Thief.txt",
+    "syncedLyrics": "lyrics/Vampire Empire - Big Thief.lrc"
   },
   {
     "file": "Velvet Ring - 2023 Remaster - Big Thief.mp3",
-    "duration": 156.02938775510205
+    "title": "Velvet Ring - 2023 Remaster",
+    "artist": "Big Thief",
+    "duration": 156.0,
+    "lyrics": "lyrics/Velvet Ring - 2023 Remaster - Big Thief.txt",
+    "syncedLyrics": "lyrics/Velvet Ring - 2023 Remaster - Big Thief.lrc"
   },
   {
     "file": "VII. After Everything - STYXVII.mp3",
-    "duration": 205.94938775510204
+    "title": "VII. After Everything",
+    "artist": "STYXVII",
+    "duration": 205.9,
+    "lyrics": "lyrics/VII. After Everything - STYXVII.txt",
+    "syncedLyrics": "lyrics/VII. After Everything - STYXVII.lrc"
   },
   {
     "file": "wanna fucking scream!!! - Fur_Trash.mp3",
-    "duration": 145.6587755102041
+    "title": "wanna fucking scream!!!",
+    "artist": "Fur:Trash",
+    "duration": 145.7
   },
   {
     "file": "We All Fall Down - STOMACH BOOK.mp3",
-    "duration": 232.15020408163267
+    "title": "We All Fall Down",
+    "artist": "STOMACH BOOK",
+    "duration": 232.2,
+    "lyrics": "lyrics/We All Fall Down - STOMACH BOOK.txt",
+    "syncedLyrics": "lyrics/We All Fall Down - STOMACH BOOK.lrc"
   },
   {
     "file": "WEIGHTLESS! - femtanyl.mp3",
-    "duration": 144.92734693877551
+    "title": "WEIGHTLESS!",
+    "artist": "femtanyl",
+    "duration": 144.9,
+    "lyrics": "lyrics/WEIGHTLESS! - femtanyl.txt",
+    "syncedLyrics": "lyrics/WEIGHTLESS! - femtanyl.lrc"
   },
   {
     "file": "Wet - Dazey and the Scouts.mp3",
-    "duration": 171.65061224489796
+    "title": "Wet",
+    "artist": "Dazey and the Scouts",
+    "duration": 171.7,
+    "lyrics": "lyrics/Wet - Dazey and the Scouts.txt",
+    "syncedLyrics": "lyrics/Wet - Dazey and the Scouts.lrc"
   },
   {
     "file": "whatever you want - pupsies.mp3",
-    "duration": 179.43510204081633
+    "title": "whatever you want",
+    "artist": "pupsies",
+    "duration": 179.4,
+    "lyrics": "lyrics/whatever you want - pupsies.txt",
+    "syncedLyrics": "lyrics/whatever you want - pupsies.lrc"
   },
   {
     "file": "Why do i miss u - STYXVII.mp3",
-    "duration": 125.59673469387755
+    "title": "Why do i miss u",
+    "artist": "STYXVII",
+    "duration": 125.6,
+    "lyrics": "lyrics/Why do i miss u - STYXVII.txt",
+    "syncedLyrics": "lyrics/Why do i miss u - STYXVII.lrc"
   },
   {
     "file": "Windows 98 Breakcore - AeroBlitz.mp3",
-    "duration": 103.47102040816327
+    "title": "Windows 98 Breakcore",
+    "artist": "AeroBlitz",
+    "duration": 103.5
   },
   {
     "file": "WORLDWID3 - femtanyl, zombAe.mp3",
-    "duration": 147.8269387755102
+    "title": "WORLDWID3",
+    "artist": "femtanyl, zombAe",
+    "duration": 147.8,
+    "lyrics": "lyrics/WORLDWID3 - femtanyl, zombAe.txt",
+    "syncedLyrics": "lyrics/WORLDWID3 - femtanyl, zombAe.lrc"
   },
   {
     "file": "…well, better than the alternative - Will Wood.mp3",
-    "duration": 255.24244897959184
+    "title": "…well, better than the alternative",
+    "artist": "Will Wood",
+    "duration": 255.2,
+    "lyrics": "lyrics/…well, better than the alternative - Will Wood.txt",
+    "syncedLyrics": "lyrics/…well, better than the alternative - Will Wood.lrc"
   },
   {
     "file": "おつかれSUMMER - HALCALI.mp3",
-    "duration": 239.6473469387755
+    "title": "おつかれSUMMER",
+    "artist": "HALCALI",
+    "duration": 239.6,
+    "lyrics": "lyrics/おつかれSUMMER - HALCALI.txt",
+    "syncedLyrics": "lyrics/おつかれSUMMER - HALCALI.lrc"
   },
   {
     "file": "人気インフルエンサー☆ - STYXVII, Maruyama Yuki.mp3",
-    "duration": 108.06857142857143
+    "title": "人気インフルエンサー☆",
+    "artist": "STYXVII, Maruyama Yuki",
+    "duration": 108.1,
+    "lyrics": "lyrics/人気インフルエンサー☆ - STYXVII, Maruyama Yuki.txt",
+    "syncedLyrics": "lyrics/人気インフルエンサー☆ - STYXVII, Maruyama Yuki.lrc"
   }
 ]
