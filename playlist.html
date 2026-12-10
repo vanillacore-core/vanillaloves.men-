@@ -27,7 +27,7 @@ h1{font-size:2rem;letter-spacing:-.02em}
 svg{width:20px;height:20px;fill:currentColor;display:block}
 .play-all svg{width:24px;height:24px}
 main{flex:1;overflow-y:auto;padding:0 12px 12px}
-.track{display:grid;grid-template-columns:36px 1fr auto;gap:12px;align-items:center;padding:10px 12px;border-radius:8px;cursor:pointer}
+.track{display:grid;grid-template-columns:36px 1fr auto auto;gap:12px;align-items:center;padding:10px 12px;border-radius:8px;cursor:pointer}
 .track:hover{background:var(--row)}
 .track.current{background:var(--row)}
 .track.current .t{color:var(--accent)}
@@ -50,6 +50,14 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;heigh
 input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radius:50%;background:var(--text)}
 .vol input{flex:0 1 100px}
 [hidden]{display:none!important}
+.dlb{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.dlb:hover{color:var(--text)}.dlb.done,.dlb.busy{color:var(--accent)}.dlb svg{width:18px;height:18px}
+.track.unavail{opacity:.4}
+#dl{flex:1;overflow-y:auto;padding:0 24px 24px}
+.dlbar{display:flex;gap:8px;padding:4px 0 8px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px}.pill:hover{background:var(--row)}
+.dlrow{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.dlrow>*{min-width:0}
 #lyrics{flex:1;overflow-y:auto;padding:0 24px;position:relative}
 .sync{padding:32vh 0}
 .ln{display:block;width:100%;text-align:left;font-size:clamp(1.3rem,4vw,1.9rem);font-weight:700;line-height:1.25;padding:8px 0;color:var(--muted);opacity:.5;transition:color .25s,opacity .25s}
@@ -73,6 +81,7 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radiu
     <p class="sub" id="count"></p>
   </div>
   <div class="big">
+    <button class="toggle" id="dlBtn" aria-pressed="false" aria-label="Downloads" title="Offline downloads"><svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg></button>
     <button class="toggle" id="shuffle" aria-pressed="false" aria-label="Shuffle" title="Shuffle"><svg viewBox="0 0 24 24"><path d="M17 3l4 4-4 4V8h-2.6l-3.1 4.4-1.6-1.1L12.600 6.700 13.400 6H17V3zM3 6h4.500l8.100 11.600.8.4H17v-3l4 4-4 4v-3h-1.100l-1.300-.5L6.500 8H3V6zm0 10h3.500l2-2.900 1.600 1.100L7.600 18H3v-2z"/></svg></button>
     <button class="toggle" id="repeat" aria-pressed="false" aria-label="Repeat: off" title="Repeat"><svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg></button>
     <button class="play-all" id="playAll" aria-label="Play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
@@ -81,6 +90,12 @@ input[type=range]::-moz-range-thumb{width:12px;height:12px;border:0;border-radiu
 
 <main id="list" aria-label="Songs"></main>
 <section id="lyrics" aria-label="Lyrics" aria-live="polite" hidden></section>
+<section id="dl" aria-label="Downloads" hidden>
+  <p class="note" id="dlSum"></p>
+  <div class="dlbar"><button class="pill" id="dlAll">Download all</button><button class="pill" id="dlClear">Remove all</button></div>
+  <p class="note" id="dlStatus" role="status"></p>
+  <div id="dlList"></div>
+</section>
 
 <footer>
   <div class="now"><div class="t" id="npTitle">Nothing playing</div><div class="a" id="npArtist"></div></div>
@@ -121,7 +136,11 @@ function fromFile(file){
   return m ? {artist:m[1].trim(), title:m[2].trim()} : {artist:'', title:base.trim()};
 }
 
-async function loadTracks(){
+async function loadTracks(){ // network first; falls back to the copy saved in IndexedDB
+  try { const l = await fetchTracks(); DB.put('meta', 'playlist', l).catch(() => {}); return l; }
+  catch (e) { const saved = await DB.get('meta', 'playlist').catch(() => null); if (saved) return saved; throw e; }
+}
+async function fetchTracks(){
   try {
     const r = await fetch(MANIFEST, {cache:'no-cache'});
     if (!r.ok) throw 0;
@@ -141,13 +160,15 @@ async function loadTracks(){
 
 function render(){
   $('title').textContent = PLAYLIST_TITLE;
-  $('count').textContent = tracks.length + (tracks.length === 1 ? ' song' : ' songs');
+  $('count').textContent = tracks.length + (tracks.length === 1 ? ' song' : ' songs') + (navigator.onLine ? '' : ' · offline');
   $('list').innerHTML = tracks.map((t,i) => `
     <div class="track" data-i="${i}" tabindex="0" role="button" aria-label="Play ${esc(t.title)}">
       <span class="idx">${i+1}</span>
       <div style="min-width:0"><div class="t">${esc(t.title)}</div>${t.artist ? `<div class="a">${esc(t.artist)}</div>` : ''}</div>
       <span class="d" id="d${i}">${t.duration ? fmt(t.duration) : ''}</span>
+      <button class="dlb"></button>
     </div>`).join('');
+  paintAll();
 }
 
 function buildOrder(first){
@@ -168,8 +189,7 @@ function buildOrder(first){
 function playTrack(i){
   if (pos < 0 || order[pos] !== i) pos = order.indexOf(i);
   const t = tracks[i];
-  audio.src = SONGS_DIR + encodeURIComponent(t.file);
-  audio.play().catch(() => {});
+  setSrc(t);
   document.querySelectorAll('.track.current').forEach(e => e.classList.remove('current'));
   const row = document.querySelector(`.track[data-i="${i}"]`);
   row.classList.add('current');
@@ -204,14 +224,20 @@ function toggle(){
 
 /* ---- Events ---- */
 $('list').addEventListener('click', e => {
-  const row = e.target.closest('.track'); if (!row) return;
+  const b = e.target.closest('.dlb');
+  if (b){
+    const t = tracks[+b.closest('.track').dataset.i];
+    if (jobs.has(t.file)) jobs.get(t.file).ctrl.abort(); else if (!downloaded.has(t.file)) downloadTrack(+b.closest('.track').dataset.i);
+    return;
+  }
+  const row = e.target.closest('.track'); if (!row || row.classList.contains('unavail')) return;
   const i = +row.dataset.i;
   if (order[pos] === i){ toggle(); return; }
   if (shuffle) buildOrder(i);
   playTrack(i);
 });
 $('list').addEventListener('keydown', e => {
-  if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); e.target.click(); }
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('track')){ e.preventDefault(); e.target.click(); }
 });
 $('play').onclick = $('playAll').onclick = toggle;
 $('next').onclick = () => next(false);
@@ -241,7 +267,9 @@ const setPlaying = p => {
 audio.onplay = () => setPlaying(true);
 audio.onpause = () => setPlaying(false);
 audio.onended = () => next(true);
-audio.onerror = () => { if (pos >= 0) setTimeout(() => next(true), 300); }; // skip unplayable files
+let errStreak = 0;
+audio.onerror = () => { if (pos >= 0 && ++errStreak < tracks.length) setTimeout(() => next(true), 300); }; // skip unplayable files
+audio.addEventListener('playing', () => { errStreak = 0; });
 
 let seeking = false;
 audio.ontimeupdate = () => {
@@ -302,7 +330,7 @@ function parseLrc(text){
 async function loadLyrics(i){
   if (lyrCache.has(i)) return lyrCache.get(i);
   const t = tracks[i];
-  const get = async p => { const r = await fetch(songUrl(p)); if (!r.ok) throw 0; return r.text(); };
+  const get = async p => { const s = await DB.get('lyrics', p).catch(() => null); if (s != null) return s; const r = await fetch(songUrl(p)); if (!r.ok) throw 0; return r.text(); };
   let res = {type: 'none'};
   if (t.syncedLyrics){
     try {
@@ -363,6 +391,7 @@ function updateLyrics(force){
 }
 
 function setLyrics(on){
+  if (on && dlOpen) setDl(false);
   lyricsOpen = on;
   lyricsBtn.setAttribute('aria-pressed', on);
   lyricsEl.hidden = !on;
@@ -383,8 +412,166 @@ lyricsEl.addEventListener('click', e => {
 audio.addEventListener('timeupdate', () => updateLyrics());
 audio.addEventListener('seeked', () => updateLyrics(true));
 
+/* ---- Offline storage (IndexedDB) ---- */
+const DB = (() => {
+  let conn;
+  const open = () => conn || (conn = new Promise((res, rej) => {
+    const r = indexedDB.open('music-player', 1);
+    r.onupgradeneeded = () => ['meta', 'songs', 'lyrics'].forEach(n => r.result.createObjectStore(n));
+    r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+  }));
+  const tx = async (store, mode, fn) => {
+    const db = await open();
+    return new Promise((res, rej) => {
+      const t = db.transaction(store, mode), q = fn(t.objectStore(store));
+      t.oncomplete = () => res(q && q.result); t.onerror = t.onabort = () => rej(t.error);
+    });
+  };
+  return {
+    get: (s, k) => tx(s, 'readonly', o => o.get(k)), put: (s, k, v) => tx(s, 'readwrite', o => o.put(v, k)),
+    del: (s, k) => tx(s, 'readwrite', o => o.delete(k)), clear: s => tx(s, 'readwrite', o => o.clear()),
+    all: s => tx(s, 'readonly', o => o.getAll()), keys: s => tx(s, 'readonly', o => o.getAllKeys()),
+  };
+})();
+
+const ICON_DL = '<svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>';
+const ICON_CHECK = '<svg viewBox="0 0 24 24"><path d="M9 16.200L4.800 12l-1.400 1.400L9 19 21 7l-1.400-1.400z"/></svg>';
+const fmtSize = b => b >= 1e9 ? (b / 1e9).toFixed(1) + ' GB' : (b / 1e6).toFixed(1) + ' MB';
+const downloaded = new Map(); // file -> {size, lyrics:[paths]}
+const jobs = new Map();       // file -> {ctrl, pct}
+let dlOpen = false, bulk = false, objUrl = null, srcTok = 0;
+
+async function refreshDownloaded(){
+  try {
+    const [keys, recs] = [await DB.keys('songs'), await DB.all('songs')];
+    downloaded.clear();
+    keys.forEach((k, n) => downloaded.set(k, {size: recs[n].size, lyrics: recs[n].lyrics || []}));
+  } catch {}
+}
+
+// Plays the saved copy when there is one, otherwise streams from the server
+async function setSrc(t){
+  const tok = ++srcTok;
+  let url = SONGS_DIR + encodeURIComponent(t.file), blob = null;
+  if (downloaded.has(t.file)) blob = (await DB.get('songs', t.file).catch(() => null))?.blob;
+  if (tok !== srcTok) return;
+  if (objUrl){ URL.revokeObjectURL(objUrl); objUrl = null; }
+  if (blob) url = objUrl = URL.createObjectURL(blob);
+  audio.src = url;
+  audio.play().catch(() => {});
+}
+
+function paintRow(i){
+  const t = tracks[i], row = document.querySelector(`.track[data-i="${i}"]`); if (!row) return;
+  const done = downloaded.has(t.file), job = jobs.get(t.file), b = row.querySelector('.dlb');
+  row.classList.toggle('unavail', !navigator.onLine && !done);
+  b.className = 'dlb' + (done ? ' done' : job ? ' busy' : '');
+  b.innerHTML = done ? ICON_CHECK : job ? Math.round(job.pct) + '%' : ICON_DL;
+  const label = done ? 'Downloaded' : job ? 'Cancel download' : 'Download for offline';
+  b.title = label; b.setAttribute('aria-label', label + ': ' + t.title);
+  if (job && dlOpen) for (const el of $('dlList').querySelectorAll('[data-p]')) if (el.dataset.p === t.file) el.textContent = Math.round(job.pct) + '%';
+}
+const paintAll = () => tracks.forEach((_, i) => paintRow(i));
+
+function dlMsg(s){
+  $('dlStatus').textContent = s;
+  if (!dlOpen){ const c = $('count'), old = c.textContent; c.textContent = s; setTimeout(() => { if (c.textContent === s) c.textContent = old; }, 5000); }
+}
+
+async function downloadTrack(i){
+  const t = tracks[i];
+  if (jobs.has(t.file) || downloaded.has(t.file)) return;
+  if (!navigator.onLine){ dlMsg('You’re offline.'); return; }
+  const ctrl = new AbortController(), job = {ctrl, pct: 0};
+  jobs.set(t.file, job); paintRow(i); renderDl();
+  try {
+    navigator.storage?.persist?.(); // ask the browser not to evict our saved songs
+    const r = await fetch(SONGS_DIR + encodeURIComponent(t.file), {signal: ctrl.signal});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const total = +r.headers.get('content-length') || 0, chunks = [], rd = r.body.getReader();
+    let got = 0;
+    for (;;){
+      const {done, value} = await rd.read(); if (done) break;
+      chunks.push(value); got += value.length; job.pct = total ? got / total * 100 : 0; paintRow(i);
+    }
+    const blob = new Blob(chunks, {type: r.headers.get('content-type') || 'audio/mpeg'}), saved = [];
+    for (const p of [t.lyrics, t.syncedLyrics]){
+      if (!p) continue;
+      try {
+        const lr = await fetch(songUrl(p), {signal: ctrl.signal});
+        if (lr.ok){ await DB.put('lyrics', p, await lr.text()); saved.push(p); }
+      } catch (e) { if (e.name === 'AbortError') throw e; }
+    }
+    await DB.put('songs', t.file, {blob, size: blob.size, savedAt: Date.now(), lyrics: saved});
+    downloaded.set(t.file, {size: blob.size, lyrics: saved});
+    lyrCache.delete(i);
+  } catch (e) {
+    if (e.name !== 'AbortError') dlMsg(`Couldn’t download “${t.title}”: ` + (e.name === 'QuotaExceededError' ? 'not enough storage space.' : e.message));
+  } finally { jobs.delete(t.file); paintRow(i); renderDl(); }
+}
+
+async function downloadAll(){
+  if (bulk){ bulk = false; jobs.forEach(j => j.ctrl.abort()); return; }
+  if (!navigator.onLine){ dlMsg('You’re offline.'); return; }
+  bulk = true;
+  for (let i = 0; i < tracks.length && bulk; i++) await downloadTrack(i);
+  bulk = false; renderDl();
+}
+
+async function removeFile(f){
+  try {
+    await DB.del('songs', f);
+    for (const p of downloaded.get(f)?.lyrics || []) await DB.del('lyrics', p);
+  } catch (e) { dlMsg('Couldn’t remove: ' + e.message); return; }
+  downloaded.delete(f);
+  const i = tracks.findIndex(t => t.file === f); if (i >= 0) paintRow(i);
+  renderDl();
+}
+
+function renderDl(){
+  if (!dlOpen) return;
+  const used = [...downloaded.values()].reduce((s, v) => s + v.size, 0);
+  const base = `${downloaded.size} of ${tracks.length} songs saved · ${fmtSize(used)} used`;
+  $('dlSum').textContent = base;
+  navigator.storage?.estimate?.().then(e => { if (e.quota) $('dlSum').textContent = base + ` (${fmtSize(e.quota)} available)`; }).catch(() => {});
+  $('dlAll').textContent = bulk ? 'Stop' : 'Download all';
+  const files = [...new Set([...jobs.keys(), ...downloaded.keys()])];
+  $('dlList').innerHTML = files.length ? files.map(f => {
+    const job = jobs.get(f), title = tracks.find(t => t.file === f)?.title || f;
+    return `<div class="dlrow"><div class="t">${esc(title)}</div><span class="d" data-p="${esc(f)}">${job ? Math.round(job.pct) + '%' : fmtSize(downloaded.get(f).size)}</span><button class="pill" data-f="${esc(f)}" data-act="${job ? 'cancel' : 'remove'}">${job ? 'Cancel' : 'Remove'}</button></div>`;
+  }).join('') : '<p class="msg">Nothing downloaded yet. Use the download icon next to a song, or “Download all”.</p>';
+}
+
+function setDl(on){
+  if (on && lyricsOpen) setLyrics(false);
+  dlOpen = on;
+  $('dlBtn').setAttribute('aria-pressed', on);
+  $('dl').hidden = !on; $('list').hidden = on;
+  if (on) renderDl();
+}
+$('dlBtn').onclick = () => setDl(!dlOpen);
+$('dlAll').onclick = downloadAll;
+$('dlClear').onclick = async () => {
+  if (!downloaded.size || !confirm('Remove all downloaded songs from this device?')) return;
+  jobs.forEach(j => j.ctrl.abort()); bulk = false;
+  try { await DB.clear('songs'); await DB.clear('lyrics'); } catch (e) { dlMsg('Couldn’t remove: ' + e.message); return; }
+  downloaded.clear(); paintAll(); renderDl();
+};
+$('dlList').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.act === 'cancel') jobs.get(b.dataset.f)?.ctrl.abort(); else removeFile(b.dataset.f);
+};
+const netChange = () => {
+  $('count').textContent = $('count').textContent.replace(' · offline', '') + (navigator.onLine ? '' : ' · offline');
+  paintAll();
+};
+addEventListener('online', netChange); addEventListener('offline', netChange);
+
+// The service worker only keeps the page itself available offline; songs, lyrics and the playlist live in IndexedDB.
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+
 /* ---- Start ---- */
-loadTracks().then(list => {
+refreshDownloaded().then(loadTracks).then(list => {
   tracks = list.map(x => ({...fromFile(x.file), ...x}));
   if (!tracks.length){ $('list').innerHTML = '<p class="msg">No songs found. Add audio files to the songs folder and regenerate playlist.json.</p>'; return; }
   render(); buildOrder();
